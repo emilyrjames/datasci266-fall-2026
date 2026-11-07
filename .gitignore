@@ -28,6 +28,8 @@ transformers-env/
 # Generated T5 training runs, model weights, and checkpoints
 /T5 Baseline/t5-medical-error-detection/
 /T5 Baseline/t5-overfit-*/
+/T5 Baseline/t5-pmc-then-medec/
+/T5 Baseline/t5-pmc-unpaired-then-medec/
 
 # Experiment logging
 wandb/

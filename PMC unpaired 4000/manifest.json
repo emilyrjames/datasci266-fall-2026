@@ -1,0 +1,51 @@
+{
+  "seed": 42,
+  "source_file": "/Users/emilyjames/Documents/DATASCI 266 NLP/datasci266-fall-2026/data/PMC-Patients.csv",
+  "source_sha256": "97f41501c8fb05e1c5e0ec35b6509d0f354cca86777ae8db9ff2f204ce2eef20",
+  "original_pairs_sha256": "d9c9b0bf9e8a93f8c6dddc24cbc45637a2b3deb0356ddc12e2c5f643364cfe1c",
+  "original_annotations_sha256": "f2a7589de4ca22b7db60f8dfac9c980edc2294ffd1976f1fc5741eedc955458d",
+  "sampling": "Uniform seeded random priorities over length-eligible original PMC rows outside the old patient/article IDs; first 2,000 passing candidates from the first 8,000 priorities, at most one case per article.",
+  "counts": {
+    "source_rows": 167034,
+    "initial_eligible": 141538,
+    "excluded_length": 22980,
+    "excluded_old_patient_or_article": 2516,
+    "animal_or_missing_human_case_cue": 88,
+    "already_used_article": 7
+  },
+  "error_records": 2000,
+  "new_no_error_records": 2000,
+  "total_records": 4000,
+  "distinct_patient_ids": 4000,
+  "distinct_article_ids": 4000,
+  "retained_errors_unchanged": true,
+  "all_new_no_error_articles_disjoint": true,
+  "overlap_screen": {
+    "references": "All 4,000 old PMC variants, all official MEDEC texts, and previously accepted new controls",
+    "exact": "case/punctuation/whitespace normalized",
+    "near": "5-word shingle Jaccard >= .8 or containment >= .9",
+    "accepted_matches": 0,
+    "semantic_overlap_not_ruled_out": true
+  },
+  "medec_arrow_sha256": {
+    "train": "179e8a5d5e3c98c13705c4963008e25b4b9daa18d93e33354bedd65aff975334",
+    "validation": "972c3ff239c6d28887daab4f14ca534fdf4ab3b2cdeeeb2d89fb7a1d8deb0ff5",
+    "test": "55fe8bf4ef8f86ea7ff703ff51f0ef861838bf6096e559769a737f229fbd6b8a"
+  },
+  "tokenizer": "google-t5/t5-base",
+  "token_audit": {
+    "max": 1368,
+    "above_1536": 0,
+    "above_512": 2887
+  },
+  "labels": "Original case reports are presumed no-error, not clinically verified; existing errors retain provisional labels.",
+  "normalization": "Same as paired experiment: literal backslash-n -> space, CRLF -> LF.",
+  "topic_matching": "Not performed: new controls are random original cases, not diagnosis-matched counterparts.",
+  "artifact_sha256": {
+    "retained_errors.jsonl": "cbbd09e0cdb0aa3c7ae636c324cb990e4413181714891806347a40a64572fc82",
+    "sampled_no_error.jsonl": "487b20427d91dfd41dadf65ce2f55f7b4829cde69aabffa9e0e38b99830d1b65",
+    "candidate_unpaired.jsonl": "8ee52416f689634ae786c1688b8bdcaba96462bf80ba5b0301eb1efa3168a575",
+    "no_error_source_rows.jsonl": "fd4532b728a0570864b353b3d1c182a669e1f7606e92f7eb8260e0818ea39dae",
+    "sampling_rejections.json": "a72d6e44c8c940095d5a202f540593da3e987058142371c54fa5d6b3eb566594"
+  }
+}

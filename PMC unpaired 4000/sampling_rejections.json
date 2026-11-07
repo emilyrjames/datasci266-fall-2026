@@ -1,0 +1,382 @@
+[
+  {
+    "patient_uid": "3866674-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6167577-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4777037-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7158964-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4015647-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3353677-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8383703-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6326103-2",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8588840-2",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8617377-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "5733439-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6700531-2",
+    "reason": "already_used_article"
+  },
+  {
+    "patient_uid": "5155138-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3853609-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3200042-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "1395322-3",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3544066-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "5131465-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "1543630-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4782477-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "5519995-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7898577-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6773958-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8072080-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6901809-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7703707-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8133078-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8172793-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "5723980-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3886442-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8383571-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6945791-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4739400-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6079617-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8466844-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8674554-2",
+    "reason": "already_used_article"
+  },
+  {
+    "patient_uid": "2689217-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7303259-3",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7563786-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3562647-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4531192-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4353272-7",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3740675-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7931109-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7981656-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3276952-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3977331-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "2885881-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3304231-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3350258-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6563640-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7535564-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8319233-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3766625-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6698357-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "5808971-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7984941-1",
+    "reason": "already_used_article"
+  },
+  {
+    "patient_uid": "7780015-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7220019-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4248616-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7747067-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4606699-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6138098-2",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "5015571-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6865338-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8485875-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8655981-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3650989-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7649914-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4196314-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7006440-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3877504-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3099194-3",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "8168629-2",
+    "reason": "already_used_article"
+  },
+  {
+    "patient_uid": "8260478-5",
+    "reason": "already_used_article"
+  },
+  {
+    "patient_uid": "8695747-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "2483297-4",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "5134171-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3808038-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4821516-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4533578-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7885642-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4846062-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7527865-6",
+    "reason": "already_used_article"
+  },
+  {
+    "patient_uid": "5244732-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3681711-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4719277-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "2737772-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3162855-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "2387154-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "6023302-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "3781661-2",
+    "reason": "already_used_article"
+  },
+  {
+    "patient_uid": "4289345-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "7452949-1",
+    "reason": "animal_or_missing_human_case_cue"
+  },
+  {
+    "patient_uid": "4362993-1",
+    "reason": "animal_or_missing_human_case_cue"
+  }
+]

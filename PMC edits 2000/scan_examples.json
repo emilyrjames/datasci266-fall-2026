@@ -1,0 +1,1144 @@
+[
+  {
+    "patient_uid": "3001201-1",
+    "sentences": [
+      "A 60-year-old male presented with history of vague abdominal pain since 6 years and mass per abdomen since 40 years.",
+      "Pain was on and off and was felt around the umbilical and epigastric region, increasing after taking food, and was non-radiating.",
+      "Mass was seen to occupy the right lumbar, right iliac fossa, epigastric and umbilical region with a firm consistency.",
+      "The mass was regressing in size since 2 years.",
+      "There was history of loss of weight and appetite since 4 months.",
+      "He was a known alcoholic and smoker for 20 years.",
+      "Ultrasound scan showed a well-defined capsulated mixed echogenic retroperitoneal mass with areas of necrosis and calcification seen extending from the right paravertebral umbilical region.",
+      "CT scan showed a large well-defined peripherally enhancing retroperitoneal hypodense mass with areas of peripheral calcifications noted in the right lower abdomen, causing mass effect suggestive of retroperitoneal schwannoma.",
+      "Ultrasound guided FNAC of the retroperitoneal mass was performed using a disposable 10-ml syringe and 22- gauge disposable lumbar puncture (LP) needle; at multiple sites in the mass, maintaining negative pressure.",
+      "FNA smears were stained with hematoxylin and eosin (H and E), Papanicolaou stain (Pap) and May-Grünwald-Geimsa (MGG) stain.",
+      "Moderately cellular smear showed a few sheets of polygonal cells with round, uniform nuclei and vacuolated cytoplasm (cyst macrophages) [Figure and ] along with fragments of fibroadipose tissue and occasional cohesive clusters of spindle cells with elongated nuclei [], Verocay body like arrangement of the spindle cells [], suggestive of benign spindle cell lesion, probably schwannoma.",
+      "The patient was taken up for surgery, and pre-operatively, the mass was identified in the right loin area, attached to right abdominal wall via mesentry.",
+      "Ureter was identified medial to the mass.",
+      "Posteriorly, mass was attached to the transverse process of the underlying vertebra, inferior venacava and to right common iliac artery.",
+      "Debulking of the mass was done and sent for histopathology.",
+      "Gross examination revealed two thick membranous soft tissue masses measuring 11×7×1.5 cm and 10×7×0.5 cm.",
+      "External surface appeared smooth.",
+      "Cut surface appeared ragged showing multiple nodules, the largest measuring 3×2.5×1 cm [].",
+      "Cut section of the nodule showed grey white to grey brown areas.",
+      "Histopathological examination revealed schwannoma surrounded by thick fibrocollagenous wall, showing collection of foamy histiocytes and areas of hyalinization [].",
+      "Verocay bodies (palisading nodules) with Antoni A (highly ordered cellular component, well -organised spindle cells in palisading pattern) [] and Antoni B (less cellular, loose textured pleomorphic cells against a myxoid background) were present focally.",
+      "Degenerative changes like cystic degeneration, coagulative necrosis and foci of calcification [] were seen.",
+      "The stroma showed infiltration by lymphoplasmacytic cells.",
+      "Immunohistochemical staining for S-100 protein strongly highlighted the spindle cells [].",
+      "There was no evidence of malignancy.",
+      "The final diagnosis was retroperitoneal schwannoma with cystic degeneration."
+    ],
+    "options": [
+      {
+        "sentence_id": 19,
+        "original_sentence": "Histopathological examination revealed schwannoma surrounded by thick fibrocollagenous wall, showing collection of foamy histiocytes and areas of hyalinization [].",
+        "edited_sentence": "Histopathological examination revealed meningioma surrounded by thick fibrocollagenous wall, showing collection of foamy histiocytes and areas of hyalinization [].",
+        "original_span": "schwannoma",
+        "replacement_span": "meningioma",
+        "edit_start": 39,
+        "edit_end": 49,
+        "source_diagnosis": "schwannoma",
+        "replacement_diagnosis": "meningioma",
+        "supporting_sentence_ids": [
+          25
+        ],
+        "rule_id": "schwannoma"
+      },
+      {
+        "sentence_id": 25,
+        "original_sentence": "The final diagnosis was retroperitoneal schwannoma with cystic degeneration.",
+        "edited_sentence": "The final diagnosis was retroperitoneal meningioma with cystic degeneration.",
+        "original_span": "schwannoma",
+        "replacement_span": "meningioma",
+        "edit_start": 40,
+        "edit_end": 50,
+        "source_diagnosis": "schwannoma",
+        "replacement_diagnosis": "meningioma",
+        "supporting_sentence_ids": [
+          19
+        ],
+        "rule_id": "schwannoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "6393102-1",
+    "sentences": [
+      "A 32-year-old man was admitted for a spontaneous oppressive left side chest pain with a left arm irradiation for 2 days.",
+      "He had a history of HME diagnosed in the childhood, with multiple leg exostosis resections and a leg-length inequalities correction.",
+      "No genetic testing was available.",
+      "He was a tobacco and cannabis smoker (13-pack-years).",
+      "At admission, clinical exam did not reveal any sign of acute respiratory failure but a slight decrease in breath sounds in the left lung.",
+      "Blood pressure was 130/80 mmHg, cardiac rate: 62 per minute, Sa02: 98%.",
+      "Standard blood analysis and ECG were normal.",
+      "A chest X-ray identified a left pneumothorax extending on axillary line and 2 dense opacities, 1 is located near the left fifth rib and the other being located near the right sixth rib (Fig. A).",
+      "A chest computed tomography (CT) was performed and confirmed the left side pneumothorax and multiple costal exostoses (Fig. B–D).",
+      "One exostosis was developed from the anterior arch of the left fifth rib with an intra-thoracic involvement and had a contact with the pneumothorax.",
+      "Furthermore, CT-scan revealed bilateral paraseptal emphysema with an apical predominance.",
+      "Given clinical and radiological presentations, a conservative management was first proposed, resulting in a progressive and spontaneous improvement.",
+      "The patient was discharged from hospital after 2 days management.",
+      "Chest X-ray performed 2 weeks later exhibited complete resolution of the pneumothorax.",
+      "Pulmonary function tests identified: forced expiratory volume in the first second (FEV1) 93% of predicted value, FEV1/forced vital capacity (FVC) 92%, RV 179% pred.",
+      "The Alpha-1-antitrypsin level was normal.",
+      "Several weeks after this event, a surgical management of rib exostoses was proposed in order to prevent any pneumothorax recurrence.",
+      "Surgery was performed by left-sided video-assisted thoracoscopy (VATS) and revealed exostoses of the left-sided fourth and fifth ribs with tight pulmonary adherences.",
+      "A partial resection of the left-sided fourth and fifth ribs exhibiting intrathoracic exostosis lesions as well as a resection of 2 small emphysematous bullae were performed (Fig. ).",
+      "Due to double exostoses withdrawal, an early pulmonary hernia occurs and was taken care with a Vicryl plate to filling the anterior parietal defect.",
+      "Histological examination demonstrated emphysematous bullae and exostosis of the fourth and fifth ribs, with no sign of malignant transformation.",
+      "Written informed consent was obtained from the patient for publication of this case report."
+    ],
+    "options": [
+      {
+        "sentence_id": 7,
+        "original_sentence": "A chest X-ray identified a left pneumothorax extending on axillary line and 2 dense opacities, 1 is located near the left fifth rib and the other being located near the right sixth rib (Fig. A).",
+        "edited_sentence": "A chest X-ray identified a left hemothorax extending on axillary line and 2 dense opacities, 1 is located near the left fifth rib and the other being located near the right sixth rib (Fig. A).",
+        "original_span": "pneumothorax",
+        "replacement_span": "hemothorax",
+        "edit_start": 32,
+        "edit_end": 44,
+        "source_diagnosis": "pneumothorax",
+        "replacement_diagnosis": "hemothorax",
+        "supporting_sentence_ids": [
+          8
+        ],
+        "rule_id": "pneumothorax"
+      },
+      {
+        "sentence_id": 8,
+        "original_sentence": "A chest computed tomography (CT) was performed and confirmed the left side pneumothorax and multiple costal exostoses (Fig. B–D).",
+        "edited_sentence": "A chest computed tomography (CT) was performed and confirmed the left side hemothorax and multiple costal exostoses (Fig. B–D).",
+        "original_span": "pneumothorax",
+        "replacement_span": "hemothorax",
+        "edit_start": 75,
+        "edit_end": 87,
+        "source_diagnosis": "pneumothorax",
+        "replacement_diagnosis": "hemothorax",
+        "supporting_sentence_ids": [
+          7
+        ],
+        "rule_id": "pneumothorax"
+      }
+    ]
+  },
+  {
+    "patient_uid": "4019898-1",
+    "sentences": [
+      "A 54-year-old Caucasian man underwent right pleural biopsy in December 2005 for recurrent pleural effusion and locally advanced malignant mesothelioma was diagnosed.",
+      "Subsequently, he was treated with chemotherapy containing cisplatin and pemetrexed for seven cycles; CT scan showed a partial response.",
+      "In December 2006, he underwent surgery involving total right pleuro-pneumonectomy plus partial resection of the pericardium and diaphragm.",
+      "The histological features showed epithelioid malignant mesothelioma involving the parietal and the visceral pleurae, the lung, the pericardium and the diaphragm.",
+      "Subsequent radiotherapy to the right chest was administered using 50.4 Gy, 28 fractions.",
+      "The patient remained disease-free until June 2009 when an isoechogenic and hypodense nodule of 35 × 16 mm was discovered on US and CT scan in the right side of the anterior abdominal wall.",
+      "An ultrasound-guided biopsy showed metastasis of mesothelioma.",
+      "In August 2009, the nodule was surgically removed, and radiotherapy was then administered to this site using 45 Gy, 15 fractions.",
+      "In September 2011, a relapse in the mediastinum (lymph nodes) was found by CT scan and Positron Emission Tomography (PET), so six cycles of chemotherapy with cisplatin and pemetrexed were started which lasted until January 2012.",
+      "Complete response at PET examination in February 2012 was demonstrated.",
+      "In November 2012, a right submandibular salivary gland tumefaction was recorded.",
+      "US examination showed right submandibular gland hypertrophy (Figure ), confirmed on CT scan and with neither US nor CT signs of metastasis; a diagnosis of inflammation of the gland was made.",
+      "Anti-inflammatory therapy was administered; the patient also received antibiotic therapy but without improvement.",
+      "An US-guided FNAB of the right submandibular salivary gland was then performed using a 22-gauge needle and showed atypical mesothelial cells, with nuclear enlargement and increased chromatin representation (Figure ).",
+      "Immunocytochemistry showed positivity for calretinin (Figure ) and nuclear, weak and focal positivity for WT-1 (Figure ).",
+      "Based on the previous history of malignant mesothelioma and the morphologic features of the cells, immunocytochemistry allowed confirmation of the diagnosis of right submandibular involvement from epithelioid mesothelioma.",
+      "The subsequent PET scan was positive for the right submandibular salivary gland.",
+      "The patient was treated with radiotherapy to this site.",
+      "A computerized literature search through MEDLINE, Cancerlit and Embase was performed, in order to make a comparison with our case, applying the words: ‘mesothelioma', ‘metastasis', ‘oral cavity', ‘mouth', ‘buccal', ‘tongue', ‘head and neck area’.",
+      "Articles and abstracts were also identified by back-referencing from original and relevant papers.",
+      "Selected for the present review were papers published in English before April 2013."
+    ],
+    "options": [
+      {
+        "sentence_id": 0,
+        "original_sentence": "A 54-year-old Caucasian man underwent right pleural biopsy in December 2005 for recurrent pleural effusion and locally advanced malignant mesothelioma was diagnosed.",
+        "edited_sentence": "A 54-year-old Caucasian man underwent right pleural biopsy in December 2005 for recurrent pleural effusion and locally advanced malignant adenocarcinoma was diagnosed.",
+        "original_span": "mesothelioma",
+        "replacement_span": "adenocarcinoma",
+        "edit_start": 138,
+        "edit_end": 150,
+        "source_diagnosis": "mesothelioma",
+        "replacement_diagnosis": "adenocarcinoma",
+        "supporting_sentence_ids": [
+          3,
+          6
+        ],
+        "rule_id": "mesothelioma"
+      },
+      {
+        "sentence_id": 3,
+        "original_sentence": "The histological features showed epithelioid malignant mesothelioma involving the parietal and the visceral pleurae, the lung, the pericardium and the diaphragm.",
+        "edited_sentence": "The histological features showed epithelioid malignant adenocarcinoma involving the parietal and the visceral pleurae, the lung, the pericardium and the diaphragm.",
+        "original_span": "mesothelioma",
+        "replacement_span": "adenocarcinoma",
+        "edit_start": 55,
+        "edit_end": 67,
+        "source_diagnosis": "mesothelioma",
+        "replacement_diagnosis": "adenocarcinoma",
+        "supporting_sentence_ids": [
+          0,
+          6
+        ],
+        "rule_id": "mesothelioma"
+      },
+      {
+        "sentence_id": 6,
+        "original_sentence": "An ultrasound-guided biopsy showed metastasis of mesothelioma.",
+        "edited_sentence": "An ultrasound-guided biopsy showed metastasis of adenocarcinoma.",
+        "original_span": "mesothelioma",
+        "replacement_span": "adenocarcinoma",
+        "edit_start": 49,
+        "edit_end": 61,
+        "source_diagnosis": "mesothelioma",
+        "replacement_diagnosis": "adenocarcinoma",
+        "supporting_sentence_ids": [
+          0,
+          3
+        ],
+        "rule_id": "mesothelioma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "5526823-1",
+    "sentences": [
+      "A 58-year-old man consulted for blurry vision in both eyes of 4 weeks duration.",
+      "His past medical history was relevant for cutaneous melanoma diagnosed 5 months before.",
+      "It was located in the lumbar region of his back.",
+      "Breslow’s depth was 1.8 mm and the sentinel node had metastasis.",
+      "He received surgery for this tumour and, at the moment of consultation, he was under treatment with adjuvant interferon alpha (20 million IU administered subcutaneously three times a week).",
+      "Visual acuity was 20/32 in his right eye and 20/50 in his left eye; anterior segment biomicroscopy revealed few cells and intraocular pressure was 14 mmHg in both eyes.",
+      "Funduscopy revealed dense whitish vitreous opacities without signs of chorioretinal inflammation.",
+      "Optical coherence tomography showed hyperreflective bands anterior to the retina corresponding to the vitreous opacities (Fig. ).",
+      "A diagnostic vitrectomy was performed in the left eye and the cytological study revealed dissociated cells forming irregular groups with atypia, positive for homatropine methylbromide 45 (HMB45) by inmunohistochemistry, consistent with a metastatic origin from a cutaneous melanoma (Figs. and ).",
+      "With the diagnosis of metastatic cutaneous melanoma, and since the melanoma was positive for the V600 mutation, interferon was replaced by dabrafenib.",
+      "Brain and orbital magnetic resonance imaging were performed to rule out extraocular involvement, with negative results.",
+      "After 10 weeks of treatment with dabrafenib the patient consulted for blurry vision and redness in his RE.",
+      "Examination revealed severe anterior uveitis and hypopyon.",
+      "Topical prednisolone with tapering doses and cycloplegic drops were started, which successfully resolved the uveitis.",
+      "This was attributed to dabrafenib.",
+      "A new ophthalmological evaluation was performed after 16 weeks of dabrafenib treatment, revealing a complete absence of vitreous opacities in the left eye (the vitrectomised eye) as well as in the right eye, with visual acuity 20/20 in both eyes (Fig. ).",
+      "Another examination performed after 24 weeks of dabrafenib treatment again showed complete absence of cellular infiltration of the vitreous cavity in both eyes.",
+      "Unfortunately, the patient was diagnosed with liver metastasis in the 32nd week of treatment and died shortly after."
+    ],
+    "options": [
+      {
+        "sentence_id": 8,
+        "original_sentence": "A diagnostic vitrectomy was performed in the left eye and the cytological study revealed dissociated cells forming irregular groups with atypia, positive for homatropine methylbromide 45 (HMB45) by inmunohistochemistry, consistent with a metastatic origin from a cutaneous melanoma (Figs. and ).",
+        "edited_sentence": "A diagnostic vitrectomy was performed in the left eye and the cytological study revealed dissociated cells forming irregular groups with atypia, positive for homatropine methylbromide 45 (HMB45) by inmunohistochemistry, consistent with a metastatic origin from a cutaneous squamous cell carcinoma (Figs. and ).",
+        "original_span": "melanoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 273,
+        "edit_end": 281,
+        "source_diagnosis": "melanoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          9
+        ],
+        "rule_id": "melanoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "5109396-3",
+    "sentences": [
+      "A 48 year old male milkman presented with progressive ulcerative lesion dorsum of right hand since 4 years ().",
+      "A radiograph of the right hand excluded any bony lesion.",
+      "Magnetic resonance image of right hand excluded any tendon sheath lesion.",
+      "The lesion has been excised and the specimen sent for histopathological and microbiological examination.",
+      "The postoperative wound was grafted with STSG ().",
+      "The grafted site was inspected for graft taken on 5th day ().",
+      "Histopathological examination of the excised specimen confirmed the diagnosis of granulomatous tuberculosis ().",
+      "The aerobic and anaerobic cultures were negative.",
+      "The tubercular culture using BACTEC confirmed the presence of M. bovis.",
+      "There is satisfactory functional recovery of hand and he has completed anti-tubercular therapy under the national tuberculosis control program of our country.",
+      "The patients with suspected primary tuberculosis of soft tissue of hand were referred to Hand clinic of the department of Plastic and Reconstructive Surgery.",
+      "There were 3 males and 2 females with a mean age of 44.75±6.61 years (19 to 48 years).",
+      "Based on clinical suspicion, plain radiographs and MRI, there were 3 patients with involvement of synovial sheath of tendons and 2 patients with involvement of skin of hand.",
+      "Tuberculosis was confirmed in all the cases by histopathological examination.",
+      "M. bovis was confirmed microbiologically in all the cases as etiological agent."
+    ],
+    "options": [
+      {
+        "sentence_id": 6,
+        "original_sentence": "Histopathological examination of the excised specimen confirmed the diagnosis of granulomatous tuberculosis ().",
+        "edited_sentence": "Histopathological examination of the excised specimen confirmed the diagnosis of granulomatous sarcoidosis ().",
+        "original_span": "tuberculosis",
+        "replacement_span": "sarcoidosis",
+        "edit_start": 95,
+        "edit_end": 107,
+        "source_diagnosis": "tuberculosis",
+        "replacement_diagnosis": "sarcoidosis",
+        "supporting_sentence_ids": [
+          13
+        ],
+        "rule_id": "tuberculosis"
+      },
+      {
+        "sentence_id": 13,
+        "original_sentence": "Tuberculosis was confirmed in all the cases by histopathological examination.",
+        "edited_sentence": "Sarcoidosis was confirmed in all the cases by histopathological examination.",
+        "original_span": "Tuberculosis",
+        "replacement_span": "Sarcoidosis",
+        "edit_start": 0,
+        "edit_end": 12,
+        "source_diagnosis": "tuberculosis",
+        "replacement_diagnosis": "sarcoidosis",
+        "supporting_sentence_ids": [
+          6
+        ],
+        "rule_id": "tuberculosis"
+      }
+    ]
+  },
+  {
+    "patient_uid": "3534629-1",
+    "sentences": [
+      "A 43-year-old man with a tumor in his left leg was referred to our institute.",
+      "The diagnosis was myxoid liposarcoma based upon biopsy findings.",
+      "Radiation and chemotherapy were administered.",
+      "Consequent wide resection with the surrounding normal tissue was performed.",
+      "Two years after the initial surgery, when the patient was 45 years of age, metastasis appeared in the right neck region and the retroperitoneum, and resection of these lesions was performed.",
+      "Seven years after the initial surgery, when the patient was 50 years of age, lung metastasis was found and resection was performed.",
+      "Eight years after the initial surgery, when the patient was 51 years of age, recurrence was found in the thigh and involved the major vessels.",
+      "Amputation at the thigh was carried out.",
+      "Histological diagnosis of myxoid liposarcoma was confirmed in each of the resected materials.",
+      "Chemotherapy was performed after every resection of metastatic and recurrent lesions.",
+      "Ten years after the initial operation, at 53 years of age, the patient experienced back pain.",
+      "Plain radiographs showed a compression type fracture in the second lumbar vertebra.",
+      "MRI of all the vertebrae showed abnormally high signal intensity on T2-imaging with fat suppression in eight vertebrae: the fifth cervical vertebra (C5), the seventh, tenth, eleventh and twelfth thoracic vertebrae (T7, T10, T11 and T12), the second and fourth lumbar vertebrae (L2 and L4), and the second sacral vertebra (S2).",
+      "High signal intensity on the MRI was seen throughout the entire vertebral body in L2 accompanied by deformity, suggestive of a pathological fracture.",
+      "Extraskeletal extension of the lesion was seen in the T12, L2 and S2 vertebrae (Figure  ).",
+      "Bone scans showed negative findings except for the L2 fracture.",
+      "FDG-PET was negative for all of the vertebrae, including the fractured L2 vertebra (Figure  ).",
+      "These examinations of bone scans and FDG-PET were performed within one month after the MRI examination.",
+      "With a diagnosis of vertebral metastasis arising from myxoid liposarcoma, radiation and chemotherapy were administered.",
+      "The patient was informed that data from his case would be submitted for publication, and his consent was obtained."
+    ],
+    "options": [
+      {
+        "sentence_id": 1,
+        "original_sentence": "The diagnosis was myxoid liposarcoma based upon biopsy findings.",
+        "edited_sentence": "The diagnosis was myxoid lipoma based upon biopsy findings.",
+        "original_span": "liposarcoma",
+        "replacement_span": "lipoma",
+        "edit_start": 25,
+        "edit_end": 36,
+        "source_diagnosis": "liposarcoma",
+        "replacement_diagnosis": "lipoma",
+        "supporting_sentence_ids": [
+          8,
+          18
+        ],
+        "rule_id": "liposarcoma"
+      },
+      {
+        "sentence_id": 8,
+        "original_sentence": "Histological diagnosis of myxoid liposarcoma was confirmed in each of the resected materials.",
+        "edited_sentence": "Histological diagnosis of myxoid lipoma was confirmed in each of the resected materials.",
+        "original_span": "liposarcoma",
+        "replacement_span": "lipoma",
+        "edit_start": 33,
+        "edit_end": 44,
+        "source_diagnosis": "liposarcoma",
+        "replacement_diagnosis": "lipoma",
+        "supporting_sentence_ids": [
+          1,
+          18
+        ],
+        "rule_id": "liposarcoma"
+      },
+      {
+        "sentence_id": 18,
+        "original_sentence": "With a diagnosis of vertebral metastasis arising from myxoid liposarcoma, radiation and chemotherapy were administered.",
+        "edited_sentence": "With a diagnosis of vertebral metastasis arising from myxoid lipoma, radiation and chemotherapy were administered.",
+        "original_span": "liposarcoma",
+        "replacement_span": "lipoma",
+        "edit_start": 61,
+        "edit_end": 72,
+        "source_diagnosis": "liposarcoma",
+        "replacement_diagnosis": "lipoma",
+        "supporting_sentence_ids": [
+          1,
+          8
+        ],
+        "rule_id": "liposarcoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "7850837-1",
+    "sentences": [
+      "This is a 65-year-old gentleman who was referred from his primary care provider for further evaluation of a right shoulder lesion that was found during routine work-up of atraumatic shoulder pain.",
+      "After performing appropriate imaging studies and open biopsy, he was diagnosed with a large Grade II chondrosarcoma involving the right scapula and glenohumeral joint ().",
+      "The decision was made to proceed with radical resection of the tumor and reconstruction with total scapular reverse total shoulder replacement prosthesis.",
+      "Postoperatively, this patient's recovery was complicated by persistent wound drainage and prosthetic shoulder dislocation that occurred in physical therapy about six weeks postoperatively.",
+      "He was brought back to the OR at that time for I&D and open reduction of his shoulder dislocation with antibiotic bead placement.",
+      "Due to persistent infection, he subsequently underwent repeat irrigation and debridement with removal of deep implants, resterilization and single-stage reimplantation of the custom-made prostheses.",
+      "This was a final attempt to eradicate infection while retaining the custom made implants.",
+      "This surgery was performed about 8 weeks after the index reconstruction.",
+      "During reimplantation, the soft tissue repair about the prosthetic shoulder joint was augmented with semitendinosus allograft.",
+      "Subsequently, he progressed well, and by about 8 months postoperatively, he had 5/5 muscle strength about the shoulder and was satisfied with his functional progress and cosmetic outcome ().",
+      "Unfortunately, about one year postoperatively, he was diagnosed with chondrosarcoma recurrence and evidence of pulmonary metastasis.",
+      "He eventually underwent forequarter amputation."
+    ],
+    "options": [
+      {
+        "sentence_id": 1,
+        "original_sentence": "After performing appropriate imaging studies and open biopsy, he was diagnosed with a large Grade II chondrosarcoma involving the right scapula and glenohumeral joint ().",
+        "edited_sentence": "After performing appropriate imaging studies and open biopsy, he was diagnosed with a large Grade II osteosarcoma involving the right scapula and glenohumeral joint ().",
+        "original_span": "chondrosarcoma",
+        "replacement_span": "osteosarcoma",
+        "edit_start": 101,
+        "edit_end": 115,
+        "source_diagnosis": "chondrosarcoma",
+        "replacement_diagnosis": "osteosarcoma",
+        "supporting_sentence_ids": [
+          10
+        ],
+        "rule_id": "chondrosarcoma"
+      },
+      {
+        "sentence_id": 10,
+        "original_sentence": "Unfortunately, about one year postoperatively, he was diagnosed with chondrosarcoma recurrence and evidence of pulmonary metastasis.",
+        "edited_sentence": "Unfortunately, about one year postoperatively, he was diagnosed with osteosarcoma recurrence and evidence of pulmonary metastasis.",
+        "original_span": "chondrosarcoma",
+        "replacement_span": "osteosarcoma",
+        "edit_start": 69,
+        "edit_end": 83,
+        "source_diagnosis": "chondrosarcoma",
+        "replacement_diagnosis": "osteosarcoma",
+        "supporting_sentence_ids": [
+          1
+        ],
+        "rule_id": "chondrosarcoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "4650989-1",
+    "sentences": [
+      "A 61-year-old Japanese woman visited our outpatient clinic with a 20-year history of multiple black plaques.",
+      "On her initial visit, physical examination revealed multiple, black, pigmented plaques on the lateral side of her left dorsal foot (fig. ).",
+      "Dermoscopic findings revealed an atypical reticular pattern, asymmetric globules and dots, irregular streaks, and blue-white veil (fig. ).",
+      "A biopsy specimen showed markedly atypical melanocytes arranged in irregular nests and solitary units in all levels of the epidermis, which is demarcated by normal skin (fig. ).",
+      "Notably, in all spotted, pigmented lesions, there were no signs of dermal invasion of melanoma cells or spontaneous regression.",
+      "Immunohistochemical staining revealed that these atypical melanocytes were positive for Melan A (fig. ) and S100 (data not shown).",
+      "From the above findings, we diagnosed this patient as having multifocal melanoma in situ and excised the tumor with a 5-mm margin.",
+      "We screened for possible internal malignancy with computed tomography and found no evidence of metastasis.",
+      "In addition, a genomic analysis of BRAFV600E mutation in melanoma cells by immunohistochemical staining was performed (fig. ), and immunohistochemical staining for PD-L1 revealed a faint expression of PD-L1 on melanoma cells compared with the surrounding keratinocytes (fig. )."
+    ],
+    "options": [
+      {
+        "sentence_id": 6,
+        "original_sentence": "From the above findings, we diagnosed this patient as having multifocal melanoma in situ and excised the tumor with a 5-mm margin.",
+        "edited_sentence": "From the above findings, we diagnosed this patient as having multifocal squamous cell carcinoma in situ and excised the tumor with a 5-mm margin.",
+        "original_span": "melanoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 72,
+        "edit_end": 80,
+        "source_diagnosis": "melanoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          8
+        ],
+        "rule_id": "melanoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "7524970-1",
+    "sentences": [
+      "A 50-year-old Japanese man was diagnosed with malignant melanoma of the left parietal region.",
+      "Tumor resection and left cervical lymph node dissection were performed.",
+      "The pathological diagnosis was pT4aN1aM0 pStage IIIC with Breslow's thickness of 8.6 mm and no ulcer.",
+      "Interferon-β therapy was added as adjuvant therapy.",
+      "Seventeen months after adjuvant therapy, the fluorodeoxyglucose positron emission tomography and computed tomography (PET–CT) showed uptake around the lymph nodes along the lesser curvature and subpyloric lymph nodes (Fig. a, b).",
+      "The enhanced computed tomography (e-CT) revealed that the lymph nodes along the lesser curvature may have invaded the pancreas (Fig. c).",
+      "Esophagogastroduodenoscopy (EGD) revealed a 20 mm submucosal tumor-like lesion with a melanotic ulcer on the posterior wall of the gastric angle (Fig. d).",
+      "A biopsy of the submucosal tumor identified the lesion as melanoma.",
+      "Based on the above examination, metastasis of stomach and abdominal lymph nodes from melanoma was diagnosed.",
+      "And the pancreatic invasion of lymph nodes was suspected.",
+      "No distant metastases to the other were noted.",
+      "It was determined that surgery could completely remove the metastatic lesions.",
+      "Distal gastrectomy was planned, and pancreatectomy was planned to add as needed.",
+      "First, laparoscopic surgery was performed.",
+      "No peritoneal metastasis was noted.",
+      "In opening the omental bursa, black lymph nodes along the lesser curvature were found (Fig. a, b).",
+      "Black lymph nodes invaded the body of the pancreas, but the boundaries were clear (Fig. c).",
+      "No other metastases were confirmed, and it was considered that complete resection was possible.",
+      "Laparoscopic distal gastrectomy was performed with lymph node dissection.",
+      "Second, the dorsal side of the pancreas was separated from the superior mesenteric vein and the pancreas was divided above the portal vein using a linear stapler (Fig. d).",
+      "The metastasis resection was completed by laparoscopic surgery, but the procedure was shifted to open surgery for gastrointestinal reconstruction.",
+      "A midline incision was made in the epigastric wall.",
+      "The distal pancreas was dissected, and a specimen was extracted.",
+      "Roux-en-Y reconstruction was performed, and four anastomoses were performed: gastrojejunostomy, pancreaticojejunostomy and two jejunojejunostomies (Fig. ).",
+      "The operation time was 543 min and blood loss were 200 ml.",
+      "The specimens showed submucosal tumors with melanocytic ulcers (Fig. a), as well as smooth melanin-like solid lymph nodes with clear demarcation lines that invade the pancreatic body (Fig. b).",
+      "Microscopic examination showed solid growth of tumor cells with distinct eosinophilic vesicles and nucleoli, many of which contained melanin granules (Fig. c, d).",
+      "Immunohistochemical analysis revealed that the lesions were positive for the melanoma-specific antigens Melan-A and HMB-45 and negative for S-100.",
+      "The stomach and pancreas margins were negative.",
+      "Postoperatively, delayed gastric emptying was observed, but no other complications of Clavien–Dindo III or higher were observed.",
+      "Abdominal recurrence was observed after 9 months of relapse-free survival.",
+      "Nivolumab and ipilimumab were administered, and recurrent lesions are currently controlled.",
+      "The patient has survived more than 3 years since metastasis resection."
+    ],
+    "options": [
+      {
+        "sentence_id": 0,
+        "original_sentence": "A 50-year-old Japanese man was diagnosed with malignant melanoma of the left parietal region.",
+        "edited_sentence": "A 50-year-old Japanese man was diagnosed with malignant squamous cell carcinoma of the left parietal region.",
+        "original_span": "melanoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 56,
+        "edit_end": 64,
+        "source_diagnosis": "melanoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          7,
+          8
+        ],
+        "rule_id": "melanoma"
+      },
+      {
+        "sentence_id": 7,
+        "original_sentence": "A biopsy of the submucosal tumor identified the lesion as melanoma.",
+        "edited_sentence": "A biopsy of the submucosal tumor identified the lesion as squamous cell carcinoma.",
+        "original_span": "melanoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 58,
+        "edit_end": 66,
+        "source_diagnosis": "melanoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          0,
+          8
+        ],
+        "rule_id": "melanoma"
+      },
+      {
+        "sentence_id": 8,
+        "original_sentence": "Based on the above examination, metastasis of stomach and abdominal lymph nodes from melanoma was diagnosed.",
+        "edited_sentence": "Based on the above examination, metastasis of stomach and abdominal lymph nodes from squamous cell carcinoma was diagnosed.",
+        "original_span": "melanoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 85,
+        "edit_end": 93,
+        "source_diagnosis": "melanoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          0,
+          7
+        ],
+        "rule_id": "melanoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "3665143-1",
+    "sentences": [
+      "A 52-year-old man with back pain and right hip pain was referred to our hospital.",
+      "He had a history of lung sarcoidosis for 21 years.",
+      "The patient was treated with corticosteroids.",
+      "As his disease was considered inactive, corticosteroids were discontinued approximately 2 years after diagnosis.",
+      "Physical examination was normal.",
+      "Neither lymphadenopathy nor skin lesions were detected.",
+      "Laboratory tests were normal except alkaline phosphatase which was elevated (448 U/L, normal 40-150 U/L).",
+      "Pelvic radiographs showed sclerosis and radiolucency on multiple areas mimicking bone metastases [].",
+      "A computed tomography (CT) of thorax showed sclerotic and lytic lesions on 1st and 10th thoracic vertebras in addition to the findings of stage 4 sarcoidosis in both lungs [].",
+      "Furthermore, cranial CT and radiographs were obtained to investigate the involvement of cranium.",
+      "Although radiographs were normal, CT of the cranium revealed lytic lesions in addition to extensive sclerosis [].",
+      "There was no involvement of the brain parenchyma.",
+      "The patient was referred for bone scintigraphy to scan the whole skeleton.",
+      "Bone scintigraphy was performed 3 h after intravenous injection of 20 mCi (740 MBq) Tc99m methylene diphosphonate.",
+      "Bone scan demonstrated multiple areas of increased tracer accumulation at the calvarium, upper-to-lower thoracic spine, pelvic bones, sacrum, both sacroiliac joints, and both proximal femurs [].",
+      "After scintigraphy, bone marrow biopsy was done at 10th thoracic vertebra and demonstrated non-caseating granulomata consistent with skeletal sarcoidosis."
+    ],
+    "options": [
+      {
+        "sentence_id": 8,
+        "original_sentence": "A computed tomography (CT) of thorax showed sclerotic and lytic lesions on 1st and 10th thoracic vertebras in addition to the findings of stage 4 sarcoidosis in both lungs [].",
+        "edited_sentence": "A computed tomography (CT) of thorax showed sclerotic and lytic lesions on 1st and 10th thoracic vertebras in addition to the findings of stage 4 tuberculosis in both lungs [].",
+        "original_span": "sarcoidosis",
+        "replacement_span": "tuberculosis",
+        "edit_start": 146,
+        "edit_end": 157,
+        "source_diagnosis": "sarcoidosis",
+        "replacement_diagnosis": "tuberculosis",
+        "supporting_sentence_ids": [
+          15
+        ],
+        "rule_id": "sarcoidosis"
+      },
+      {
+        "sentence_id": 15,
+        "original_sentence": "After scintigraphy, bone marrow biopsy was done at 10th thoracic vertebra and demonstrated non-caseating granulomata consistent with skeletal sarcoidosis.",
+        "edited_sentence": "After scintigraphy, bone marrow biopsy was done at 10th thoracic vertebra and demonstrated non-caseating granulomata consistent with skeletal tuberculosis.",
+        "original_span": "sarcoidosis",
+        "replacement_span": "tuberculosis",
+        "edit_start": 142,
+        "edit_end": 153,
+        "source_diagnosis": "sarcoidosis",
+        "replacement_diagnosis": "tuberculosis",
+        "supporting_sentence_ids": [
+          8
+        ],
+        "rule_id": "sarcoidosis"
+      }
+    ]
+  },
+  {
+    "patient_uid": "5156887-2",
+    "sentences": [
+      "A 71-year-old man was admitted to our hospital for the evaluation and treatment of gastric cancer that had initially been diagnosed during a routine check-up EGD.",
+      "The patient's past medical history was unremarkable.",
+      "Laboratory findings were within their respective normal ranges including the tumor markers, serum carcinoembryonic antigen, cancer antigen 19-9, and α-fetoprotein.",
+      "The EGD revealed a 1.5-cm, superficially elevated, IIa type of early gastric cancer on the lesser curvature side of the gastric antrum.",
+      "The lesion was diagnosed as a moderately to poorly differentiated adenocarcinoma on pathological examination.",
+      "Abdominopelvic CT found no evidence of distant metastasis.",
+      "Given the clinical diagnosis of early gastric cancer, the patient had a laparoscopically assisted subtotal gastrectomy (LADG) with D1 plus lymph node dissection.",
+      "Histopathological examination revealed a tubular adenocarcinoma, which had invaded the mucosal lamina propria and no lymph node metastasis out of 14 resected lymph nodes.",
+      "The postoperative course was uneventful, and the patient was discharged 12 days after the resection.",
+      "The patient was followed up regularly with EGD (Fig ) and abdominopelvic CT without any recurrence of cancer.",
+      "The CFS, which was undertaken 5 years after the operation, revealed a 2-cm polypoid mass in the sigmoid colon, located 15 cm from the anal verge (Fig ).",
+      "Histopathological examination revealed a villous adenoma and high-grade dysplasia with focal adenocarcinoma in situ.",
+      "The patient had a colonoscopic mucosectomy.",
+      "Histopathological examination diagnosed a well-differentiated adenocarcinoma, arising in the tubulovillous adenoma, confined to the mucosa (pTis), no lymphovascular tumor emboli with negative resection margins.",
+      "Follow-up examinations including EGD, abdominopelvic CT, and CFS, which were undertaken 7 years after the initial operation and 2 years after the colonoscopic mucosectomy for colon cancer, revealed no evidence of cancer recurrence.",
+      "We monitor this individual at our out-patient department."
+    ],
+    "options": [
+      {
+        "sentence_id": 4,
+        "original_sentence": "The lesion was diagnosed as a moderately to poorly differentiated adenocarcinoma on pathological examination.",
+        "edited_sentence": "The lesion was diagnosed as a moderately to poorly differentiated squamous cell carcinoma on pathological examination.",
+        "original_span": "adenocarcinoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 66,
+        "edit_end": 80,
+        "source_diagnosis": "adenocarcinoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          11
+        ],
+        "rule_id": "adenocarcinoma"
+      },
+      {
+        "sentence_id": 11,
+        "original_sentence": "Histopathological examination revealed a villous adenoma and high-grade dysplasia with focal adenocarcinoma in situ.",
+        "edited_sentence": "Histopathological examination revealed a villous adenoma and high-grade dysplasia with focal squamous cell carcinoma in situ.",
+        "original_span": "adenocarcinoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 93,
+        "edit_end": 107,
+        "source_diagnosis": "adenocarcinoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          4
+        ],
+        "rule_id": "adenocarcinoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "6525849-1",
+    "sentences": [
+      "Patient 1 was a 70-year-old man.",
+      "He presented to our clinic in September 2008.",
+      "Ultrasound examination and UBM showed in the left eye a solid irregular-shaped thickening starting at the level of the choroidal layer of the preequatorial part of the eye, between the 5 and 6:30 o'clock positions ( left), associated with circumscribed extraocular growth, into the overlying sclera under the conjunctiva, 2 mm thick ( right).",
+      "This nodule was at about 6 mm from the limbus (); the adjacent ciliary body was thickened, and the basal diameter of the entire lesion was large about 13 mm.",
+      "The corresponding anterior chamber angle was infiltrated, the acoustic structure was heterogeneous, and the internal reflectivity was medium; transversal diameter was 8.09 mm, longitudinal diameter was 8.89 mm, and the thickness was 3.5 mm.",
+      "The diagnosis of melanoma involving the ciliary body and the anterior choroid extended into the sclera was made.",
+      "The patient was submitted to scleral full-thickness block excision (8.50 mm large) of tumor, combined to the corneal graft, 16 interrupted Nylon 10.0 sutures (Figures –).",
+      "Histological analysis confirmed the diagnosis of pigmented epithelyoid cell melanoma."
+    ],
+    "options": [
+      {
+        "sentence_id": 5,
+        "original_sentence": "The diagnosis of melanoma involving the ciliary body and the anterior choroid extended into the sclera was made.",
+        "edited_sentence": "The diagnosis of squamous cell carcinoma involving the ciliary body and the anterior choroid extended into the sclera was made.",
+        "original_span": "melanoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 17,
+        "edit_end": 25,
+        "source_diagnosis": "melanoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          7
+        ],
+        "rule_id": "melanoma"
+      },
+      {
+        "sentence_id": 7,
+        "original_sentence": "Histological analysis confirmed the diagnosis of pigmented epithelyoid cell melanoma.",
+        "edited_sentence": "Histological analysis confirmed the diagnosis of pigmented epithelyoid cell squamous cell carcinoma.",
+        "original_span": "melanoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 76,
+        "edit_end": 84,
+        "source_diagnosis": "melanoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          5
+        ],
+        "rule_id": "melanoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "6492172-3",
+    "sentences": [
+      "A 34-year-old woman presented with severe generalized headache and right-sided visual field loss.",
+      "Head CT showed acute left parieto-occipital intracerebral hemorrhage.",
+      "Two months later she developed generalized tonic–clonic seizures, treated with levetiracetam.",
+      "Examination revealed mild ideomotor apraxia only.",
+      "The patient had a significant head injury causing a left parietal skull fracture at age 4 weeks; post-traumatic focal epilepsy was treated with phenobarbitone and later carbamazepine.",
+      "At age 3 months, a growing fracture was treated by left parietal craniectomy and cadaveric dural repair (1982).",
+      "Brain MRI performed a few weeks after her intracerebral hemorrhage showed several left temporal lobar microbleeds.",
+      "Digital subtraction angiography (DSA) revealed subtle nonspecific vascular abnormalities around the craniectomy.",
+      "Imaging 3 months later showed an acute left superior parietal hemorrhage.",
+      "Repeat DSA showed no new vascular abnormalities.",
+      "MRI performed 15 months later showed regression of the left temporal hematoma, and mild gyral swelling in the temporal and parietal parenchyma with abnormal sulcal fluid-attenuated inversion recovery signal, local leptomeningeal enhancement, and additional microbleeds (see Fig I–K).",
+      "18F-Florbetapir amyloid PET demonstrated widespread cortical amyloid deposition (see Fig L).",
+      "CSF analyses (performed >1 year after the patient's symptomatic hemorrhage) showed low Aβ1-42 (251 pg/ml, normal range = 627–1,322 pg/ml), low total tau (81 pg/ml, normal range = 146–595 pg/ml) and phospho-tau (13 pg/ml, normal range = 24 to 68 pg/ml), but normal 14-3-3 and S100β.",
+      "Next generation sequencing for mutations in genes associated with dementia (including APP, CHMP2B, CSF1R, FUS, GRN, HTRA1, ITM2B, MAPT, NOTCH3, PRNP, PSEN1, PSEN2, TARDBP, TREM2, TYROBP, and VCP)  was negative.",
+      "APOE genotype was ε3/ε3.",
+      "Repeat MRI, performed 20 months after initial presentation, showed further accumulation of microbleeds."
+    ],
+    "options": [
+      {
+        "sentence_id": 1,
+        "original_sentence": "Head CT showed acute left parieto-occipital intracerebral hemorrhage.",
+        "edited_sentence": "Head CT showed acute left parieto-occipital ischemic stroke.",
+        "original_span": "intracerebral hemorrhage",
+        "replacement_span": "ischemic stroke",
+        "edit_start": 44,
+        "edit_end": 68,
+        "source_diagnosis": "intracerebral hemorrhage",
+        "replacement_diagnosis": "ischemic stroke",
+        "supporting_sentence_ids": [
+          6
+        ],
+        "rule_id": "intracerebral_hemorrhage"
+      },
+      {
+        "sentence_id": 6,
+        "original_sentence": "Brain MRI performed a few weeks after her intracerebral hemorrhage showed several left temporal lobar microbleeds.",
+        "edited_sentence": "Brain MRI performed a few weeks after her ischemic stroke showed several left temporal lobar microbleeds.",
+        "original_span": "intracerebral hemorrhage",
+        "replacement_span": "ischemic stroke",
+        "edit_start": 42,
+        "edit_end": 66,
+        "source_diagnosis": "intracerebral hemorrhage",
+        "replacement_diagnosis": "ischemic stroke",
+        "supporting_sentence_ids": [
+          1
+        ],
+        "rule_id": "intracerebral_hemorrhage"
+      }
+    ]
+  },
+  {
+    "patient_uid": "7671169-1",
+    "sentences": [
+      "A 59-year-old male presented to the family practitioner complaining of melena, abdominal discomfort, weight loss, loss of appetite for one month, and right inguinal swelling.",
+      "Then, he was referred to the gastroenterologist for a colonoscopy which showed a splenic flexure annular mass (Figure ) 80 cm away from the anal verge that was biopsied.",
+      "The pathology examination revealed moderately differentiated adenocarcinoma.",
+      "The patient then underwent a staging workup which included chest, abdomen, and pelvis CT imaging.",
+      "It revealed the presence of locally extensive disease (Figure ) that included multiple splenic focal lesions, multiple peritoneal deposits, and a large right-sided inguinal lymph node (Figure ).",
+      "No liver or pulmonary metastases were detected.",
+      "After complete workup, the patient was referred to our service to perform an excisional biopsy of the right inguinal lymph node.",
+      "Excision was done and the pathology report revealed the presence of metastatic moderately differentiated mucinous adenocarcinoma of colorectal origin.",
+      "No further surgical intervention was offered to the patient as the multidisciplinary team decision of the Tumor Board labeled him as a metastatic disease that warrants palliative chemotherapy."
+    ],
+    "options": [
+      {
+        "sentence_id": 2,
+        "original_sentence": "The pathology examination revealed moderately differentiated adenocarcinoma.",
+        "edited_sentence": "The pathology examination revealed moderately differentiated squamous cell carcinoma.",
+        "original_span": "adenocarcinoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 61,
+        "edit_end": 75,
+        "source_diagnosis": "adenocarcinoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          7
+        ],
+        "rule_id": "adenocarcinoma"
+      },
+      {
+        "sentence_id": 7,
+        "original_sentence": "Excision was done and the pathology report revealed the presence of metastatic moderately differentiated mucinous adenocarcinoma of colorectal origin.",
+        "edited_sentence": "Excision was done and the pathology report revealed the presence of metastatic moderately differentiated mucinous squamous cell carcinoma of colorectal origin.",
+        "original_span": "adenocarcinoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 114,
+        "edit_end": 128,
+        "source_diagnosis": "adenocarcinoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          2
+        ],
+        "rule_id": "adenocarcinoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "5027061-1",
+    "sentences": [
+      "An 11-year-old boy presented with a slowly progressive painless swelling in the right parotid region for the last 10 years (Fig.1).",
+      "Physical examination revealed firm well defined non tender swelling measuring 3.5 cm × 3.5cm in the right parotid region.",
+      "The overlying skin was normal and there was no cervical lymphadenopathy.",
+      "Facial nerve function was also intact.",
+      "A high frequency ultrasonography visualized hyperechoic lesion (2.8cm × 1.1cm) in the subcutaneous plane.",
+      "CT scan showed a fat density lesion measuring approximately 3.3cm × 2.4cm × 4cm, in right parotid gland.",
+      "Fine needle aspiration cytology (FNAC) was conclusive for the presence of mature fibroadipose tissue fragments consistent with lipoma.",
+      "At surgery, the mass was encapsulated, soft, yellow and fatty, located in the superficial lobe of right parotid gland (Fig.1).",
+      "Superficial parotidectomy with lipoma excision was done without injury of any major neurovascular structures (Fig.2).",
+      "The drain was kept insitu for 48 hours.",
+      "The specimen was sent for histopathological examination and the diagnosis was confirmed as fibrolipoma, a histological variant of lipoma (Fig.2).",
+      "Postoperatively, neuropraxia of facial nerve was noticed from which the patient is improving and is doing well in follow up."
+    ],
+    "options": [
+      {
+        "sentence_id": 6,
+        "original_sentence": "Fine needle aspiration cytology (FNAC) was conclusive for the presence of mature fibroadipose tissue fragments consistent with lipoma.",
+        "edited_sentence": "Fine needle aspiration cytology (FNAC) was conclusive for the presence of mature fibroadipose tissue fragments consistent with liposarcoma.",
+        "original_span": "lipoma",
+        "replacement_span": "liposarcoma",
+        "edit_start": 127,
+        "edit_end": 133,
+        "source_diagnosis": "lipoma",
+        "replacement_diagnosis": "liposarcoma",
+        "supporting_sentence_ids": [
+          10
+        ],
+        "rule_id": "lipoma"
+      },
+      {
+        "sentence_id": 10,
+        "original_sentence": "The specimen was sent for histopathological examination and the diagnosis was confirmed as fibrolipoma, a histological variant of lipoma (Fig.2).",
+        "edited_sentence": "The specimen was sent for histopathological examination and the diagnosis was confirmed as fibrolipoma, a histological variant of liposarcoma (Fig.2).",
+        "original_span": "lipoma",
+        "replacement_span": "liposarcoma",
+        "edit_start": 130,
+        "edit_end": 136,
+        "source_diagnosis": "lipoma",
+        "replacement_diagnosis": "liposarcoma",
+        "supporting_sentence_ids": [
+          6
+        ],
+        "rule_id": "lipoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "5318304-1",
+    "sentences": [
+      "An 83-year-old woman visited our hospital complaining of dizziness.",
+      "A hematobiochemical examination revealed that the serum level of the hemoglobin was 7.0 g/dL.",
+      "There were no other abnormal data, including that for the tumor markers (CEA and CA19-9).",
+      "A series of further examinations was performed.",
+      "Colonoscopy revealed an ascending colon tumor (Fig. ), which was histologically proven to be a colon cancer (well-differentiated adenocarcinoma).",
+      "Computed tomography (CT) demonstrated not only the ascending colon cancer but also the enlarged right external iliac and inguinal lymph nodes, whereas neither the apparent metastasis to the principle organs nor regional lymph nodes were detected.",
+      "F-deoxyglucose positron emission tomography (FDG-PET) demonstrated a significant accumulation of 18F-fluorodeoxy glucose in the main colon tumor with the standardized uptake value (SUV) of 17.9 and external iliac and inguinal lymph nodes with SUV of 9.1 and 25.1, respectively, which suggested these were metastatic lymph nodes of an unknown origin (Fig. ).",
+      "However, a detailed and careful visual examination of the legs detected no evidence of abnormal finding.",
+      "A right hemicolectomy with lymph node dissection along the superior mesenteric artery, and right external iliac and inguinal lymph node dissection were performed (Fig. a, b), and we confirmed the metastasis of adenocarcinoma in these distant lymph nodes through the intraoperative histological examination.",
+      "A surgical specimen showed type 2 tumor (50 × 35 mm) in the ascending colon (Fig. c) and the histopathological examination demonstrated the tumor to be a subserosa-invasive well-differentiated adenocarcinoma (Fig. ).",
+      "As for the external iliac and inguinal lymph nodes, both of them were well-differentiated adenocarcinoma and revealed to be metastasis from the colon cancer by immunohistochemical examination, which revealed a profile that cytokeratin 7 was negative and cytokeratin 20 and caudal-related homeobox 2 (CDX2) were positive (Fig. ) [].",
+      "Surprisingly, there was no metastasis to the regional lymph nodes and extramural tumor deposits.",
+      "Finally, the tumor was diagnosed stage IV (T3 N0 M1) colon cancer according to the seventh edition of the International Union Against Cancer TNM classification.",
+      "At the patient’s request, no adjuvant chemotherapy has been applied.",
+      "The woman has had no recurrence at 27 months since the operation."
+    ],
+    "options": [
+      {
+        "sentence_id": 4,
+        "original_sentence": "Colonoscopy revealed an ascending colon tumor (Fig. ), which was histologically proven to be a colon cancer (well-differentiated adenocarcinoma).",
+        "edited_sentence": "Colonoscopy revealed an ascending colon tumor (Fig. ), which was histologically proven to be a colon cancer (well-differentiated squamous cell carcinoma).",
+        "original_span": "adenocarcinoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 129,
+        "edit_end": 143,
+        "source_diagnosis": "adenocarcinoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          8,
+          9
+        ],
+        "rule_id": "adenocarcinoma"
+      },
+      {
+        "sentence_id": 8,
+        "original_sentence": "A right hemicolectomy with lymph node dissection along the superior mesenteric artery, and right external iliac and inguinal lymph node dissection were performed (Fig. a, b), and we confirmed the metastasis of adenocarcinoma in these distant lymph nodes through the intraoperative histological examination.",
+        "edited_sentence": "A right hemicolectomy with lymph node dissection along the superior mesenteric artery, and right external iliac and inguinal lymph node dissection were performed (Fig. a, b), and we confirmed the metastasis of squamous cell carcinoma in these distant lymph nodes through the intraoperative histological examination.",
+        "original_span": "adenocarcinoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 210,
+        "edit_end": 224,
+        "source_diagnosis": "adenocarcinoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          4,
+          9
+        ],
+        "rule_id": "adenocarcinoma"
+      },
+      {
+        "sentence_id": 9,
+        "original_sentence": "A surgical specimen showed type 2 tumor (50 × 35 mm) in the ascending colon (Fig. c) and the histopathological examination demonstrated the tumor to be a subserosa-invasive well-differentiated adenocarcinoma (Fig. ).",
+        "edited_sentence": "A surgical specimen showed type 2 tumor (50 × 35 mm) in the ascending colon (Fig. c) and the histopathological examination demonstrated the tumor to be a subserosa-invasive well-differentiated squamous cell carcinoma (Fig. ).",
+        "original_span": "adenocarcinoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 193,
+        "edit_end": 207,
+        "source_diagnosis": "adenocarcinoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          4,
+          8
+        ],
+        "rule_id": "adenocarcinoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "6884965-1",
+    "sentences": [
+      "A 52-year-old female with a history of anti-tuberculosis therapy for six months was referred to our department because a new mass appeared on chest CT during a regular routine checkup.",
+      "Six months ago, the patient complained of right chest pain for one year.",
+      "At that time, the CT showed a 1.7×1.4cm nodule in the right-superior pulmonary lobe ( and ).",
+      "There were no apparent lesions in the right-inferior lobe ( and ).",
+      "She denied history of smoking, malignancy, diabetes and other serious illness.",
+      "Since both interferon-gamma release assays (IGRAs) and tuberculin skin tests were positive, a diagnosis of pulmonary tuberculosis was made.",
+      "The patient started an induction chemotherapy consisting of isoniazid, rifampicin, ethambutol, pyrazinamide and levofloxacin.",
+      "Due to the liver damage, the regimens were changed to isoniazid, rifapentine and ethambutol.",
+      "Her symptoms were gradually improved.",
+      "A week before this admission, CT scans revealed a new occupying lesion (3.4cm × 2.3cm) in the right-inferior lobe ( and ), whereas the original nodule located in the superior lobe demonstrated improvement ( and ).",
+      "The patient denied symptoms of fever, cough, chest pain or weight loss.",
+      "White blood cell (WBC) counts were 4.28×109/L with 17.80% lymphocytes.",
+      "Tuberculin skin test remained positive.",
+      "Other laboratory results including erythrocyte sedimentation rate (ESR), C-reactive protein (CRP), tumor markers, galactomannan test (GM-test), (1, 3)-β-D glucan test (G-test), autoantibodies related to connective tissue disease were within the normal ranges.",
+      "HIV test was negative.",
+      "CT-guided percutaneous lung biopsy demonstrated caseating granulomas ().",
+      "The patient was diagnosed as paradoxical reaction and was continued on anti-tuberculosis therapy.",
+      "The size of new pulmonary mass was reduced to 1.5cm × 1.3cm one month later ( and ) and was further reduced to 0.9cm × 1.1cm ( and ) three months later.",
+      "Currently, the patient is asymptomatic, and the original therapy continues."
+    ],
+    "options": [
+      {
+        "sentence_id": 5,
+        "original_sentence": "Since both interferon-gamma release assays (IGRAs) and tuberculin skin tests were positive, a diagnosis of pulmonary tuberculosis was made.",
+        "edited_sentence": "Since both interferon-gamma release assays (IGRAs) and tuberculin skin tests were positive, a diagnosis of pulmonary sarcoidosis was made.",
+        "original_span": "tuberculosis",
+        "replacement_span": "sarcoidosis",
+        "edit_start": 117,
+        "edit_end": 129,
+        "source_diagnosis": "tuberculosis",
+        "replacement_diagnosis": "sarcoidosis",
+        "supporting_sentence_ids": [
+          16
+        ],
+        "rule_id": "tuberculosis"
+      },
+      {
+        "sentence_id": 16,
+        "original_sentence": "The patient was diagnosed as paradoxical reaction and was continued on anti-tuberculosis therapy.",
+        "edited_sentence": "The patient was diagnosed as paradoxical reaction and was continued on anti-sarcoidosis therapy.",
+        "original_span": "tuberculosis",
+        "replacement_span": "sarcoidosis",
+        "edit_start": 76,
+        "edit_end": 88,
+        "source_diagnosis": "tuberculosis",
+        "replacement_diagnosis": "sarcoidosis",
+        "supporting_sentence_ids": [
+          5
+        ],
+        "rule_id": "tuberculosis"
+      }
+    ]
+  },
+  {
+    "patient_uid": "3813704-1",
+    "sentences": [
+      "A 67-year-old male patient underwent emergency left hemi-colectomy due to ileus caused by descending colon cancer.",
+      "The pathological examination was consistent with adenocarcinoma (T3N1M0).",
+      "Sixteen months following resection, there was a significant increase in routine follow-up carcinoembryonic antigen 19-9 (CA19-9): 607.7 U/ml.",
+      "Computed tomography (CT) demonstrated two solitary lesions in segment (S) eight.",
+      "Furthermore, S3 hepatic duct dilatation was clearly detected on CT scanning (Fig. ).",
+      "Magnetic resonance imaging (MRI) of the lateral segment lesion showed an irregular line shape lesion: hyper-intensity in T2-weighted; hypo-isointense in T1-weighted image (Fig. ).",
+      "These CT and MRI findings supported the identification of a fulfilment of tumour in B3.",
+      "Endoscopic retrograde cholangiopancretography (ERCP) demonstrated a stricture involving the B2 and B3 hepatic ducts but not involving the left hepatic duct.",
+      "Considering the patient's medical history along with the clinical features, the final diagnosis was secondary liver metastases due to primary descending colon adenocarcinoma, with the possibility of peripheral cholangiocarcinoma.",
+      "In order to obtain efficient bile duct tumour clearance as well as to maintain liver function (15-min retention rate of Indocyanine green: 19%), the patient underwent anatomic S8 resection and lateral segmentectomy (Fig. ).",
+      "The metastasis in the lateral segment demonstrated intra bile duct tumour growth.",
+      "Although there was B3 intra bile duct growth, there was no pathological evidence of malignancy in the left main bile duct.",
+      "For the S8 metastases, systemic S8 resection with indigo carmine S5 counter strain had also been performed.",
+      "Subsequently, normal anatomic lateral segmentectomy was performed without extra hepatic bile duct resection or cholecystectomy.",
+      "His clinical course was stable without complications, and he was discharged after 7-days of hospitalisation.",
+      "The patient is currently suffering from amyotrophic lateral sclerosis, without any sign of local metastatic tumour recurrence 14 months post-operatively.",
+      "Pathological examination for the descending colon carcinoma revealed an adenocarcinoma which was well differentiated, with one out of ten lymph node metastasis identified (Dukes' C).",
+      "Macroscopically, the surgical specimen of the liver demonstrated a papillary tumour with clear margin intra and extra hepatic duct growth.",
+      "On microscopic examination, the histological differentiation of the three metastatic tumours was identical to that of the descending colon cancer.",
+      "The lateral segment tumour was located in the intrahepatic duct which demonstrated cytokeratin (CK) 7(+), CK20(−) and caudal-type homeobox (CDX2) (−).",
+      "These findings are consistent with liver metastases due to colorectal adenocarcinoma [].",
+      "The S8 metastases did not reveal intra biliary tumour growth.",
+      "Following this histological finding, the tumour invaded into hepatic duct, followed by the hepatic duct being filled with metastatic tumour at S3."
+    ],
+    "options": [
+      {
+        "sentence_id": 1,
+        "original_sentence": "The pathological examination was consistent with adenocarcinoma (T3N1M0).",
+        "edited_sentence": "The pathological examination was consistent with squamous cell carcinoma (T3N1M0).",
+        "original_span": "adenocarcinoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 49,
+        "edit_end": 63,
+        "source_diagnosis": "adenocarcinoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          16,
+          20
+        ],
+        "rule_id": "adenocarcinoma"
+      },
+      {
+        "sentence_id": 16,
+        "original_sentence": "Pathological examination for the descending colon carcinoma revealed an adenocarcinoma which was well differentiated, with one out of ten lymph node metastasis identified (Dukes' C).",
+        "edited_sentence": "Pathological examination for the descending colon carcinoma revealed a squamous cell carcinoma which was well differentiated, with one out of ten lymph node metastasis identified (Dukes' C).",
+        "original_span": "an adenocarcinoma",
+        "replacement_span": "a squamous cell carcinoma",
+        "edit_start": 69,
+        "edit_end": 86,
+        "source_diagnosis": "adenocarcinoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          1,
+          20
+        ],
+        "rule_id": "adenocarcinoma"
+      },
+      {
+        "sentence_id": 20,
+        "original_sentence": "These findings are consistent with liver metastases due to colorectal adenocarcinoma [].",
+        "edited_sentence": "These findings are consistent with liver metastases due to colorectal squamous cell carcinoma [].",
+        "original_span": "adenocarcinoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 70,
+        "edit_end": 84,
+        "source_diagnosis": "adenocarcinoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          1,
+          16
+        ],
+        "rule_id": "adenocarcinoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "6432979-1",
+    "sentences": [
+      "A 65-year-old gentleman initially presented to the Dermatology clinic with a longstanding pedunculated skin lesion, which was diagnosed as nodular melanoma on excision biopsy.",
+      "His past medical history included non-Hodgkin’s lymphoma, successfully treated with chemotherapy and radiotherapy 30 years ago (discharged from follow-up) and difficult-to-treat hypertension.",
+      "He reported an extensive family history of malignancies, including two affected siblings (non-Hodgkin’s lymphoma) and his mother (lung cancer).",
+      "ACT scan revealed an enlarged inguinal node and a 7 cm heterogeneous left adrenal mass, raising the suspicion of an adrenal melanoma metastasis.",
+      "Fine-needle aspiration of the inguinal node was consistent with lymphatic melanoma metastasis.",
+      "To complete the staging of his malignant disease, a CT-guided adrenal biopsy was arranged after biochemical exclusion of phaeochromocytoma with three negative 24-h urine catecholamine collections (adrenaline: 50, 44, 42 nmol (reference range (RR): <190 nmol); noradrenaline: 559, 516, 496 nmol (RR: 60–650 nmol); dopamine: 1433, 1490, 1830 nmol (RR: 60–3660 nmol), respectively).",
+      "Histology revealed clusters of well-outlined, clear and granular/compact cells with no mitotic features, suggestive of benign adrenocortical adenoma.",
+      "This was considered sufficient evidence to exclude adrenal metastasis; he was accordingly classified as stage 3B melanoma (T4aN1bM0).",
+      "He underwent a left ilioinguinal block dissection followed by a ‘watchful wait’ management without follow-up imaging.",
+      "Thirty months later, an ultrasound scan prompted by abdominal discomfort revealed a significant increase in the size of the adrenal lesion.",
+      "This was confirmed by cross-sectional imaging showing a 10 cm adrenal lesion indenting the inferior liver surface, with likely infiltration of the right adrenal vein ().",
+      "Clinically, he was still hypertensive despite triple therapy with valsartan, bendroflumethiazide and amlodipine."
+    ],
+    "options": [
+      {
+        "sentence_id": 3,
+        "original_sentence": "ACT scan revealed an enlarged inguinal node and a 7 cm heterogeneous left adrenal mass, raising the suspicion of an adrenal melanoma metastasis.",
+        "edited_sentence": "ACT scan revealed an enlarged inguinal node and a 7 cm heterogeneous left adrenal mass, raising the suspicion of an adrenal squamous cell carcinoma metastasis.",
+        "original_span": "melanoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 124,
+        "edit_end": 132,
+        "source_diagnosis": "melanoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          4
+        ],
+        "rule_id": "melanoma"
+      },
+      {
+        "sentence_id": 4,
+        "original_sentence": "Fine-needle aspiration of the inguinal node was consistent with lymphatic melanoma metastasis.",
+        "edited_sentence": "Fine-needle aspiration of the inguinal node was consistent with lymphatic squamous cell carcinoma metastasis.",
+        "original_span": "melanoma",
+        "replacement_span": "squamous cell carcinoma",
+        "edit_start": 74,
+        "edit_end": 82,
+        "source_diagnosis": "melanoma",
+        "replacement_diagnosis": "squamous cell carcinoma",
+        "supporting_sentence_ids": [
+          3
+        ],
+        "rule_id": "melanoma"
+      }
+    ]
+  },
+  {
+    "patient_uid": "4969854-1",
+    "sentences": [
+      "The subject was a 60-year-old female with no issues of concern regarding her medical, family, or smoking history.",
+      "An abnormal shadow on her chest X-ray was discovered during a health exam in November 2005, and she was referred to our hospital.",
+      "Her serum angiotensin converting enzyme (ACE) value was 21.9 (6.3–21.4) mU/mL, and interleukin-6 (IL-6) value was 5.4 pg/mL (<6.0) at that time.",
+      "On her chest computed tomography (CT) scan, she had swelling of the mediastinum and hilar lymph nodes and multiple nodular shadows predominantly on the bilateral upper lobes.",
+      "A transbronchial lung biopsy was performed, and the patient was diagnosed with sarcoidosis (Stage II).",
+      "The X-ray shadow disappeared without treatment.",
+      "In December 2013, worsening was noted in the patient's chest and abdominal CT images.",
+      "She was referred to our hospital for detailed examination and was admitted.",
+      "Her peripheral capillary oxygen saturation (SpO2) was 95% (breathing normal air).",
+      "Her superficial lymph node was not palpated, and adventitious sound was not detected by stethoscopic examination.",
+      "Blood sampling showed anemia, with a hemoglobin value of 8.4 (12.1–14.6) g/dL and albumin of 1.8 (3.8–5.3) g/dL, and a C-reative protein value of 20.6 (<0.3) pg/mL, as well as normal values for ACE.",
+      "A polyclonal increase was found, with an immunoglobulin (Ig)G of 4415 (800–1600) mg/dL, IgA of 681 (100–350) mg/dL, IgM of 584 (33–190) mg/dL, and IL-6 of 75.7 (<6.0) pg/mL.",
+      "In the chest X-ray taken, bilateral ground glass opacity and infiltration shadow were found on inferior pulmonary area.",
+      "In the CT, swelling of the mediastinal and abdominal lymph node, thickened bronchovascular bundle, and multiple nodular shadows were recognized (Fig. ).",
+      "Thoracoscopy lymph node and lung biopsy (segments S4 and S8) were performed.",
+      "The lung tissue of right middle lobe and S8 revealed marked infiltration of lymphoplasmacytic infiltration to the interlobular septa and alveolar walls with fibrosis and lymphoid follicles (Fig. A,B).",
+      "Infiltrating plasma cells indicated no monoclonality by immunostaining of k and λ (Fig. C,D).",
+      "Epithelioid cell granulomas were also observed in the interlobular septa with venous involvement (Fig. E).",
+      "Based on the histopathological findings and elevated serum IL-6 level, the diagnosis was determined to be sarcoidosis with a complication of MCD.",
+      "Treatment with prednisolone 25 mg/day was started, and when verifying that the patient's condition was not aggravated, the dose was reduced and the patient is currently receiving 10 mg/day."
+    ],
+    "options": [
+      {
+        "sentence_id": 4,
+        "original_sentence": "A transbronchial lung biopsy was performed, and the patient was diagnosed with sarcoidosis (Stage II).",
+        "edited_sentence": "A transbronchial lung biopsy was performed, and the patient was diagnosed with tuberculosis (Stage II).",
+        "original_span": "sarcoidosis",
+        "replacement_span": "tuberculosis",
+        "edit_start": 79,
+        "edit_end": 90,
+        "source_diagnosis": "sarcoidosis",
+        "replacement_diagnosis": "tuberculosis",
+        "supporting_sentence_ids": [
+          18
+        ],
+        "rule_id": "sarcoidosis"
+      },
+      {
+        "sentence_id": 18,
+        "original_sentence": "Based on the histopathological findings and elevated serum IL-6 level, the diagnosis was determined to be sarcoidosis with a complication of MCD.",
+        "edited_sentence": "Based on the histopathological findings and elevated serum IL-6 level, the diagnosis was determined to be tuberculosis with a complication of MCD.",
+        "original_span": "sarcoidosis",
+        "replacement_span": "tuberculosis",
+        "edit_start": 106,
+        "edit_end": 117,
+        "source_diagnosis": "sarcoidosis",
+        "replacement_diagnosis": "tuberculosis",
+        "supporting_sentence_ids": [
+          4
+        ],
+        "rule_id": "sarcoidosis"
+      }
+    ]
+  }
+]
