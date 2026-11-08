@@ -1,0 +1,27 @@
+{
+  "arguments": {
+    "command": "evaluate",
+    "data": "artifacts/prepared",
+    "out": "artifacts/detection-compiled-100-60-validation",
+    "model": "ollama_chat/qwen3:8b",
+    "api_base": "http://localhost:11434/v1",
+    "temperature": 1.0,
+    "max_tokens": 4096,
+    "k": 3,
+    "no_retrieval": false,
+    "compiled": "artifacts/compiled-detector-100-60",
+    "mode": "detection",
+    "split": "validation",
+    "limit": null,
+    "final_test": false
+  },
+  "versions": {
+    "dspy": "3.4.1",
+    "datasets": "5.1.0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "rouge-score": "0.1.2"
+  },
+  "data_manifest_sha256": "647f782016c345b01bdb619c585ba4189772266676405706d40ecbb84057777e",
+  "model_training": "DSPy prompt/example optimization; no model weight updates"
+}
