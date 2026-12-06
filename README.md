@@ -1,19 +1,32 @@
-# Beyond Detection: Generating Corrections for Medical Errors in Clinical Text
-Medical errors in clinical documentation can result in incorrect diagnoses or treatments. This project will investigate models that can improve the automated correction of these errors in clinical text. Medical error correction is challenging because it requires both understanding the surrounding clinical context and applying specialized knowledge. Although LLMs perform well on medical exams, that knowledge hasn’t transferred to clinical tasks such as error detection and correction [1]. As LLMs are integrated into care, closing this knowledge-practice performance gap is critical for patient safety.
+# Detecting and Localizing Errors in Clinical Notes with Language Models
 
-We will use the MEDEC-MS dataset [2], the first public benchmark for clinical error detection and correction, which includes both erroneous clinical notes and the corrected text. Our primary interest is in the generation of accurate corrections to notes with an error. If time permits, we will extend the task to include error identification and localization to create a full pipeline. This task set was previously workshopped at the 2024 NAACL conference, however the team with the highest accuracy used MedQA, the dataset MEDEC-MS was built from, potentially leading to test data leakage [3]. We would like to rebuild their pipeline with a different corpus, avoiding leakage, then compare our performance.
+Brooke Jacobs and Emily James · DATASCI 266 · Fall 2026
 
-We will compare multiple generation architectures, starting with a general sequence-to-sequence transformer like T5 or BART, followed by a biomedical or clinical specific model like BioBART [4]. Finally, we will attempt to use an instruction-tuned LLM. Model fine-tuning will use a large clinical note corpus, like the PMC-Patients dataset [5], with noise injected to simulate errors. We’d like to additionally explore performance in models trained on additional clinical context via retrieval augmented generation (RAG) using an external biomedical knowledge corpus like PubMed or medical reference texts.
+This project evaluates a two-stage pipeline on MEDEC-MS. It first predicts whether a clinical note contains an error, then identifies the erroneous sentence in flagged notes. We compare T5-base, SciFive-base, and Qwen3-8B, test T5 transfer training on PMC-Patients examples with synthetic errors, and compare Qwen detection with no retrieval, PMC-Patients retrieval, and MedQA retrieval.
 
-Evaluation will use MEDEC’s official metrics: ROUGE-1, BERTScore, BLEURT, and an aggregate score, across the five error types of MEDEC.
+On the 597-note test set, Qwen3-8B reached 71.02% detection accuracy with MedQA retrieval, 58.39% without retrieval, and 56.95% with PMC-Patients retrieval. The corpus audit found possible overlap between MedQA and the evaluation notes, including retrieved questions that revealed the benchmark answer. T5 transfer training gave nearly the same error-class F1 as MEDEC-MS-only training (0.5775 and 0.5776, respectively).
 
-### References:
-Gong et al. (2025) Knowledge-Practice Performance Gap in Clinical Large Language Models: Systematic Review of 39 Benchmarks; There is a significant gap in performance between knowledge and clinical practice for LLM applications, creating real safety risks for patients.
+T5-base and SciFive-base localized errors with roughly 98% accuracy when given notes already known to contain an error. Both performed well on errors before the final sentence, and end-to-end accuracy was about 51% for both models. Detecting errors was the main bottleneck.
 
-Abacha et al. (2024) MEDEC: A Benchmark for Medical Error Detection and Correction in Clinical Notes; Establishes MEDEC as a benchmark dataset for correction of clinical notes.
+## Experiment notebooks
 
-Abacha et al. (2024) Overview of the MEDIQA-CORR 2024 Shared Task on Medical Error Detection and Correction; Correctly detecting errors and their location in clinical text is of particular challenge with the MEDEC dataset.
+| Model | Condition | Notebooks |
+| --- | --- | --- |
+| T5 | MEDEC baseline and overfit check | [Baseline](t5/t5_error_detection_baseline.ipynb), [overfit check](t5/t5_overfit_256_check.ipynb) |
+| T5 | PMC transfer training | [Paired](t5/t5_pmc_then_medec_detection.ipynb), [unpaired](t5/t5_pmc_unpaired_then_medec_detection.ipynb) |
+| Qwen | No retrieval | [MEDEC-MS validation](qwen/no-retrieval/ms_qwen_detection_no_retrieval_medec_ms_validation.ipynb), [MEDEC-MS test](qwen/no-retrieval/ms_qwen_detection_no_retrieval_medec_ms_test.ipynb) |
+| Qwen | PMC retrieval | [Detection on MEDEC-MS test](qwen/pmc-retrieval/ms_pmc_qwen_detection_retrieval_medec_ms_test.ipynb), [compiled detection](qwen/pmc-retrieval/ms_pmc_detection.ipynb), [correction](qwen/pmc-retrieval/ms_pmc_correction.ipynb) |
+| Qwen | Screened MedQA retrieval | [MEDEC-MS validation with retrieval ablations](qwen/medqa-retrieval/screened/ms_medqa_qwen_detection_drop_leakage.ipynb) |
+| Qwen | Unscreened MedQA retrieval | [MEDEC-MS validation](qwen/medqa-retrieval/unscreened/ms_medqa_qwen_detection_keep_leakage.ipynb), [MEDEC-MS test](qwen/medqa-retrieval/unscreened/ms_medqa_qwen_detection_medec_ms_test.ipynb), [PMC validation](qwen/medqa-retrieval/unscreened/ms_medqa_qwen_detection_keep_leakage_pmc_validation.ipynb) |
 
-Yuan et al. (2022) BioBART: Pretraining and Evaluation of A Biomedical Generative Language Model; Description of pretraining for BioBART and measured performance on NLP tasks. Interestingly, error correction is not mentioned.  
+Start Qwen kernels inside the repository. The notebooks locate the [shared pipeline](DSPy/README.md), which contains the CLI, tests, evaluation inputs, and artifacts. Use the existing Qwen kernel or install the [notebook requirements](DSPy/requirements-notebook.txt) in your Python environment. The unscreened MedQA condition can retrieve source cases overlapping with MEDEC-MS.
 
-Zhao et al. (2023) A large-scale dataset of patient summaries for retrieval-based clinical decision support systems; 167k+ patient descriptions extracted from PubMed; provides a large external corpus of clinical cases and associated medical literature that can support domain adaptation and RAG.
+The T5 transfer notebooks require external copies of the original PMC batches. See the [paired](t5/PMC_TRANSFER_README.md) and [unpaired](t5/PMC_UNPAIRED_README.md) input requirements. The [unscreened MedQA PMC validation notebook](qwen/medqa-retrieval/unscreened/ms_medqa_qwen_detection_keep_leakage_pmc_validation.ipynb) requires the original 500-record sample via `PMC_VALIDATION_FILE`. Saved results are available below. Place the raw PMC-Patients download at `data/PMC-Patients.csv` for PMC retrieval.
+
+### Saved artifacts
+
+- [T5 notebook metrics](t5/artifacts/README.md)
+- [Qwen without retrieval](qwen/no-retrieval/artifacts/README.md)
+- [Qwen with PMC retrieval](qwen/pmc-retrieval/artifacts/README.md)
+- [Qwen with screened MedQA](qwen/medqa-retrieval/screened/artifacts/README.md)
+- [Qwen with unscreened MedQA](qwen/medqa-retrieval/unscreened/artifacts/README.md)

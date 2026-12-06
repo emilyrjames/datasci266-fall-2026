@@ -1,0 +1,49 @@
+{
+  "medqa_pairs": {
+    "mode": "detection",
+    "n": 500,
+    "completed": 500,
+    "failed": 0,
+    "n_gold_errors": 250,
+    "n_gold_no_error": 250,
+    "error_flag_accuracy": 0.594,
+    "coverage": 1.0,
+    "positive_class": "error",
+    "confusion_matrix": {
+      "rows": [
+        "no_error",
+        "error"
+      ],
+      "columns": [
+        "no_error",
+        "error",
+        "failed"
+      ],
+      "counts": [
+        [
+          238,
+          12,
+          0
+        ],
+        [
+          191,
+          59,
+          0
+        ]
+      ]
+    },
+    "tn": 238,
+    "fp": 12,
+    "fn": 191,
+    "tp": 59,
+    "metrics_complete": true,
+    "zero_division": 0,
+    "failure_policy": "Accuracy counts failures as incorrect; class metrics withheld if any failures.",
+    "precision": 0.8309859154929577,
+    "recall": 0.236,
+    "f1": 0.367601246105919,
+    "macro_f1": 0.5343160869704853,
+    "specificity": 0.952,
+    "balanced_accuracy": 0.594
+  }
+}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+/artifacts/*
+!/artifacts/compiled-detector-100-60/
+!/artifacts/detection-compiled-100-60-validation/
+.cache/
+.env

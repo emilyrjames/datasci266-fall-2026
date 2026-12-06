@@ -1,0 +1,26 @@
+{
+  "mode": "oracle",
+  "n": 5,
+  "n_gold_errors": 5,
+  "failed": 0,
+  "rouge1_error_cases": 0.4446286656812973,
+  "rougeL_error_cases": 0.4446286656812973,
+  "official_aggregate": null,
+  "by_error_type": {
+    "diagnosis": {
+      "n": 1,
+      "rouge1": 0.8148148148148148,
+      "rougeL": 0.8148148148148148
+    },
+    "management": {
+      "n": 2,
+      "rouge1": 0.21428571428571427,
+      "rougeL": 0.21428571428571427
+    },
+    "pharmacotherapy": {
+      "n": 2,
+      "rouge1": 0.4898785425101214,
+      "rougeL": 0.4898785425101214
+    }
+  }
+}

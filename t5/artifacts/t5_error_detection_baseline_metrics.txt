@@ -1,0 +1,20 @@
+Source notebook: ../t5_error_detection_baseline.ipynb
+Saved metric output copied from the notebook. Cell and output numbers start at 1.
+
+Cell 9, output 2
+
+accuracy  precision  recall  specificity        f1  \
+majority_validation  0.555749   0.555749     1.0          0.0  0.714446
+
+                     macro_f1  balanced_accuracy  tn   fp  fn   tp
+majority_validation  0.357223                0.5   0  255   0  319
+
+Cell 16, output 3
+
+model  accuracy  precision    recall  specificity        f1  \
+0  training-majority  0.520938   0.520938  1.000000     0.000000  0.685022
+1  google-t5/t5-base  0.512563   0.526455  0.639871     0.374126  0.577649
+
+   macro_f1  balanced_accuracy   tn   fp   fn   tp
+0  0.342511           0.500000    0  286    0  311
+1  0.500706           0.506999  107  179  112  199

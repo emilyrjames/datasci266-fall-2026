@@ -26,11 +26,17 @@ transformers-env/
 !.env.sample
 
 # Generated T5 training runs, model weights, and checkpoints
-/T5 Baseline/t5-medical-error-detection/
-/T5 Baseline/t5-overfit-*/
-/T5 Baseline/t5-pmc-then-medec/
-/T5 Baseline/t5-pmc-unpaired-then-medec/
+/t5/t5-medical-error-detection/
+/t5/t5-overfit-*/
+/t5/t5-pmc-then-medec/
+/t5/t5-pmc-unpaired-then-medec/
 
 # Experiment logging
 wandb/
 runs/
+
+# Downloaded PMC-Patients source corpus
+/data/PMC-Patients.csv
+
+# Local artifacts from the previous DSPy folder name
+/MS PMC correction/artifacts/

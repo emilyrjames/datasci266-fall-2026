@@ -1,0 +1,391 @@
+Source notebook: ../t5_pmc_then_medec_detection.ipynb
+Saved metric output copied from the notebook. Cell and output numbers start at 1.
+
+Cell 11, output 2
+
+accuracy  precision  recall  specificity        f1  \
+majority_validation  0.555749   0.555749     1.0          0.0  0.714446
+
+                     macro_f1  balanced_accuracy  tn   fp  fn   tp
+majority_validation  0.357223                0.5   0  255   0  319
+
+Cell 15, output 2
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0   100  train_monitor  0.346149  0.539062  0.534975           0.539062
+1   100     validation  0.347538  0.522648  0.511158           0.511918
+
+   precision    recall  specificity   tn   fp   fn   tp
+0   0.532895  0.632812     0.445312   57   71   47   81
+1   0.565598  0.608150     0.415686  106  149  125  194
+
+Cell 15, output 4
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0   200  train_monitor  0.349532  0.500000  0.333333                0.5
+1   200     validation  0.344512  0.555749  0.357223                0.5
+
+   precision  recall  specificity  tn   fp  fn   tp
+0   0.500000     1.0          0.0   0  128   0  128
+1   0.555749     1.0          0.0   0  255   0  319
+
+Cell 15, output 6
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0   300  train_monitor  0.346050   0.53125  0.500000           0.531250
+1   300     validation  0.349304   0.47561  0.460194           0.500676
+
+   precision    recall  specificity   tn  fp   fn  tp
+0   0.562500  0.281250      0.78125  100  28   92  36
+1   0.556962  0.275862      0.72549  185  70  231  88
+
+Cell 15, output 8
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0   400  train_monitor  0.345821  0.531250  0.420290           0.531250
+1   400     validation  0.345299  0.573171  0.448395           0.526689
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.516667  0.968750     0.093750  12  116   4  124
+1   0.570076  0.943574     0.109804  28  227  18  301
+
+Cell 15, output 10
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0   500  train_monitor  0.345775  0.531250  0.520689           0.531250
+1   500     validation  0.350040  0.501742  0.496954           0.519073
+
+   precision    recall  specificity   tn  fp   fn   tp
+0   0.544444  0.382812     0.679688   87  41   79   49
+1   0.582915  0.363636     0.674510  172  83  203  116
+
+Cell 15, output 12
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0   600  train_monitor  0.365985  0.500000  0.333333                0.5
+1   600     validation  0.351077  0.555749  0.357223                0.5
+
+   precision  recall  specificity  tn   fp  fn   tp
+0   0.500000     1.0          0.0   0  128   0  128
+1   0.555749     1.0          0.0   0  255   0  319
+
+Cell 15, output 14
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0   700  train_monitor  0.358748  0.500000  0.333333                0.5
+1   700     validation  0.372610  0.444251  0.307600                0.5
+
+   precision  recall  specificity   tn  fp   fn  tp
+0        0.0     0.0          1.0  128   0  128   0
+1        0.0     0.0          1.0  255   0  319   0
+
+Cell 15, output 16
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0   800  train_monitor  0.384265  0.500000  0.333333                0.5
+1   800     validation  0.366971  0.555749  0.357223                0.5
+
+   precision  recall  specificity  tn   fp  fn   tp
+0   0.500000     1.0          0.0   0  128   0  128
+1   0.555749     1.0          0.0   0  255   0  319
+
+Cell 15, output 18
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0   900  train_monitor  0.381230  0.500000  0.333333                0.5
+1   900     validation  0.363101  0.555749  0.357223                0.5
+
+   precision  recall  specificity  tn   fp  fn   tp
+0   0.500000     1.0          0.0   0  128   0  128
+1   0.555749     1.0          0.0   0  255   0  319
+
+Cell 15, output 20
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  1000  train_monitor  0.365067  0.500000  0.333333                0.5
+1  1000     validation  0.352418  0.555749  0.357223                0.5
+
+   precision  recall  specificity  tn   fp  fn   tp
+0   0.500000     1.0          0.0   0  128   0  128
+1   0.555749     1.0          0.0   0  255   0  319
+
+Cell 15, output 22
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  1100  train_monitor  0.371503  0.500000  0.333333                0.5
+1  1100     validation  0.355709  0.555749  0.357223                0.5
+
+   precision  recall  specificity  tn   fp  fn   tp
+0   0.500000     1.0          0.0   0  128   0  128
+1   0.555749     1.0          0.0   0  255   0  319
+
+Cell 15, output 24
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  1200  train_monitor  0.380678  0.500000  0.333333                0.5
+1  1200     validation  0.362983  0.555749  0.357223                0.5
+
+   precision  recall  specificity  tn   fp  fn   tp
+0   0.500000     1.0          0.0   0  128   0  128
+1   0.555749     1.0          0.0   0  255   0  319
+
+Cell 15, output 26
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  1300  train_monitor  0.346159  0.519531  0.387095           0.519531
+1  1300     validation  0.343204  0.562718  0.384286           0.509023
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.510121  0.984375     0.054688   7  121   2  126
+1   0.560284  0.990596     0.027451   7  248   3  316
+
+Cell 15, output 28
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  1400  train_monitor  0.372653  0.500000  0.333333                0.5
+1  1400     validation  0.355988  0.555749  0.357223                0.5
+
+   precision  recall  specificity  tn   fp  fn   tp
+0   0.500000     1.0          0.0   0  128   0  128
+1   0.555749     1.0          0.0   0  255   0  319
+
+Cell 15, output 30
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  1500  train_monitor  0.344882  0.515625  0.400966           0.515625
+1  1500     validation  0.341897  0.559233  0.406761           0.509036
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.508333  0.953125     0.078125  10  118   6  122
+1   0.560440  0.959248     0.058824  15  240  13  306
+
+Cell 15, output 32
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  1600  train_monitor  0.337861  0.589844  0.575537           0.589844
+1  1600     validation  0.346780  0.536585  0.533846           0.551995
+
+   precision    recall  specificity   tn  fp   fn   tp
+0   0.641975  0.406250     0.773438   99  29   76   52
+1   0.625592  0.413793     0.690196  176  79  187  132
+
+Cell 15, output 34
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  1700  train_monitor  0.336670  0.621094  0.618527           0.621094
+1  1700     validation  0.343296  0.547038  0.534004           0.535042
+
+   precision    recall  specificity   tn   fp   fn   tp
+0   0.604027  0.703125     0.539062   69   59   38   90
+1   0.584046  0.642633     0.427451  109  146  114  205
+
+Cell 15, output 36
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  1800  train_monitor  0.333183  0.605469  0.590465           0.605469
+1  1800     validation  0.342703  0.547038  0.506775           0.521667
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.576271  0.796875     0.414062  53   75  26  102
+1   0.570406  0.749216     0.294118  75  180  80  239
+
+Cell 15, output 38
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  1900  train_monitor  0.330519  0.640625  0.640076           0.640625
+1  1900     validation  0.344370  0.548780  0.533768           0.535429
+
+   precision    recall  specificity   tn   fp   fn   tp
+0   0.630435  0.679688     0.601562   77   51   41   87
+1   0.583799  0.655172     0.415686  106  149  110  209
+
+Cell 15, output 40
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  2000  train_monitor  0.371958  0.500000  0.333333                0.5
+1  2000     validation  0.366230  0.555749  0.357223                0.5
+
+   precision  recall  specificity  tn   fp  fn   tp
+0   0.500000     1.0          0.0   0  128   0  128
+1   0.555749     1.0          0.0   0  255   0  319
+
+Cell 15, output 42
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  2100  train_monitor  0.350877  0.500000  0.333333           0.500000
+1  2100     validation  0.351934  0.559233  0.365807           0.503922
+
+   precision  recall  specificity  tn   fp  fn   tp
+0   0.500000     1.0     0.000000   0  128   0  128
+1   0.557692     1.0     0.007843   2  253   0  319
+
+Cell 15, output 44
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  2200  train_monitor  0.335163  0.554688  0.462541           0.554688
+1  2200     validation  0.342936  0.552265  0.408478           0.503553
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.529915  0.968750     0.140625  18  110   4  124
+1   0.557621  0.940439     0.066667  17  238  19  300
+
+Cell 15, output 46
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  2300  train_monitor  0.330818  0.597656  0.545120           0.597656
+1  2300     validation  0.354180  0.501742  0.464168           0.537956
+
+   precision    recall  specificity   tn  fp   fn  tp
+0   0.804878  0.257812     0.937500  120   8   95  33
+1   0.660194  0.213166     0.862745  220  35  251  68
+
+Cell 15, output 48
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  2400  train_monitor  0.343156  0.503906  0.348601           0.503906
+1  2400     validation  0.349353  0.555749  0.371141           0.501574
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.501976  0.992188     0.015625   2  126   1  127
+1   0.556537  0.987461     0.015686   4  251   4  315
+
+Cell 15, output 50
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  2500  train_monitor  0.324016  0.687500  0.687195           0.687500
+1  2500     validation  0.343853  0.560976  0.549910           0.550335
+
+   precision    recall  specificity   tn   fp   fn   tp
+0   0.676471  0.718750     0.656250   84   44   36   92
+1   0.597101  0.645768     0.454902  116  139  113  206
+
+Cell 15, output 52
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  2600  train_monitor  0.335377  0.535156  0.412425           0.535156
+1  2600     validation  0.347720  0.557491  0.388111           0.505108
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.518367  0.992188     0.078125  10  118   1  127
+1   0.558348  0.974922     0.035294   9  246   8  311
+
+Cell 15, output 54
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  2700  train_monitor  0.329060  0.578125  0.498513           0.578125
+1  2700     validation  0.345063  0.555749  0.420883           0.508261
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.543478  0.976562     0.179688  23  105   3  125
+1   0.560150  0.934169     0.082353  21  234  21  298
+
+Cell 15, output 56
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  2800  train_monitor  0.320709  0.667969  0.651901           0.667969
+1  2800     validation  0.343072  0.547038  0.485862           0.514979
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.617486  0.882812     0.453125  58   70  15  113
+1   0.565121  0.802508     0.227451  58  197  63  256
+
+Cell 15, output 58
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  2900  train_monitor  0.320109  0.664062  0.647179           0.664062
+1  2900     validation  0.343488  0.543554  0.484690           0.512238
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.614130  0.882812     0.445312  57   71  15  113
+1   0.563474  0.793103     0.231373  59  196  66  253
+
+Cell 15, output 60
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  3000  train_monitor  0.326027  0.582031  0.508531           0.582031
+1  3000     validation  0.346080  0.555749  0.423402           0.508654
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.546256  0.968750     0.195312  25  103   4  124
+1   0.560377  0.931034     0.086275  22  233  22  297
+
+Cell 15, output 62
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  3100  train_monitor  0.320711  0.636719  0.606447           0.636719
+1  3100     validation  0.344442  0.534843  0.457277           0.498894
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.587940  0.914062     0.359375  46   82  11  117
+1   0.555085  0.821317     0.176471  45  210  57  262
+
+Cell 15, output 64
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  3200  train_monitor  0.327390  0.578125  0.498513           0.578125
+1  3200     validation  0.347974  0.555749  0.410395           0.506688
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.543478  0.976562     0.179688  23  105   3  125
+1   0.559259  0.946708     0.066667  17  238  17  302
+
+Cell 15, output 66
+
+step          split      loss  accuracy  macro_f1  balanced_accuracy  \
+0  3288  train_monitor  0.325485  0.578125  0.505685           0.578125
+1  3288     validation  0.346902  0.554007  0.422390           0.507087
+
+   precision    recall  specificity  tn   fp  fn   tp
+0   0.544248  0.960938     0.195312  25  103   5  123
+1   0.559546  0.927900     0.086275  22  233  23  296
+
+Cell 15, output 74
+
+split      loss  accuracy  precision    recall  specificity  \
+0  train_monitor  0.324016  0.687500   0.676471  0.718750     0.656250
+1     validation  0.343853  0.560976   0.597101  0.645768     0.454902
+
+         f1  macro_f1  balanced_accuracy   tn   fp   fn   tp
+0  0.696970  0.687195           0.687500   84   44   36   92
+1  0.620482  0.549910           0.550335  116  139  113  206
+
+Cell 15, output 77
+
+phase       loss  accuracy  precision    recall  specificity  \
+0   pretrained  10.253087  0.444251   0.000000  0.000000     1.000000
+1    after_PMC   0.352865  0.555749   0.555944  0.996865     0.003922
+2  after_MEDEC   0.343853  0.560976   0.597101  0.645768     0.454902
+
+         f1  macro_f1  balanced_accuracy   tn   fp   fn   tp
+0  0.000000  0.307600           0.500000  255    0  319    0
+1  0.713805  0.360793           0.500393    1  254    1  318
+2  0.620482  0.549910           0.550335  116  139  113  206
+
+Cell 19, output 2
+
+threshold  macro_f1  balanced_accuracy  precision    recall  specificity
+230   0.500000  0.549910           0.550335   0.597101  0.645768     0.454902
+231   0.500097  0.549910           0.550335   0.597101  0.645768     0.454902
+236   0.502781  0.549351           0.549554   0.597059  0.636364     0.462745
+234   0.500941  0.548870           0.549161   0.596491  0.639498     0.458824
+232   0.500393  0.548376           0.548768   0.595930  0.642633     0.454902
+239   0.505004  0.548272           0.548380   0.596439  0.630094     0.466667
+229   0.499387  0.547870           0.548374   0.595376  0.645768     0.450980
+237   0.503712  0.547807           0.547987   0.595870  0.633229     0.462745
+264   0.511480  0.547806           0.548005   0.599359  0.586207     0.509804
+235   0.502500  0.547330           0.547594   0.595308  0.636364     0.458824
+
+Cell 19, output 3
+
+Original threshold, 0.5:
+{'accuracy': 0.5609756097560976, 'precision': 0.5971014492753624, 'recall': 0.64576802507837, 'specificity': 0.4549019607843137, 'f1': 0.6204819277108434, 'macro_f1': 0.549910385343025, 'balanced_accuracy': 0.5503349929313418, 'tn': 116, 'fp': 139, 'fn': 113, 'tp': 206}
+
+Cell 21, output 3
+
+model  accuracy  precision    recall  specificity        f1  \
+0  training-majority  0.520938   0.520938  1.000000     0.000000  0.685022
+1  google-t5/t5-base  0.495812   0.512626  0.652733     0.325175  0.574257
+
+   macro_f1  balanced_accuracy  tn   fp   fn   tp
+0  0.342511           0.500000   0  286    0  311
+1  0.478094           0.488954  93  193  108  203

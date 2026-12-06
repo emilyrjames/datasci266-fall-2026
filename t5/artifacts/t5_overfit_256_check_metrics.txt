@@ -1,0 +1,11 @@
+Source notebook: ../t5_overfit_256_check.ipynb
+Saved metric output copied from the notebook. Cell and output numbers start at 1.
+
+Cell 9, output 3
+
+Before training: {'before_loss': 10.166582107543945, 'before_accuracy': 0.5, 'before_precision': 0.0, 'before_recall': 0.0, 'before_specificity': 1.0, 'before_f1': 0.0, 'before_macro_f1': 0.3333333333333333, 'before_balanced_accuracy': 0.5, 'before_tn': 128, 'before_fp': 0, 'before_fn': 128, 'before_tp': 0}
+
+Cell 11, output 1
+
+Final memorization metrics: {'accuracy': 0.98828125, 'precision': 1.0, 'recall': 0.9765625, 'specificity': 1.0, 'f1': 0.9881422924901185, 'macro_f1': 0.9882796404535534, 'balanced_accuracy': 0.98828125, 'tn': 128, 'fp': 0, 'fn': 3, 'tp': 125}
+First-token scores agree with inference without gold labels.

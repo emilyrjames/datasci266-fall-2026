@@ -1,0 +1,47 @@
+{
+  "mode": "detection",
+  "n": 574,
+  "completed": 574,
+  "failed": 0,
+  "n_gold_errors": 319,
+  "n_gold_no_error": 255,
+  "error_flag_accuracy": 0.5313588850174216,
+  "coverage": 1.0,
+  "positive_class": "error",
+  "confusion_matrix": {
+    "rows": [
+      "no_error",
+      "error"
+    ],
+    "columns": [
+      "no_error",
+      "error",
+      "failed"
+    ],
+    "counts": [
+      [
+        201,
+        54,
+        0
+      ],
+      [
+        215,
+        104,
+        0
+      ]
+    ]
+  },
+  "tn": 201,
+  "fp": 54,
+  "fn": 215,
+  "tp": 104,
+  "metrics_complete": true,
+  "zero_division": 0,
+  "failure_policy": "Accuracy counts failures as incorrect; class metrics withheld if any failures.",
+  "precision": 0.6582278481012658,
+  "recall": 0.32601880877742945,
+  "f1": 0.4360587002096436,
+  "macro_f1": 0.517582256215105,
+  "specificity": 0.788235294117647,
+  "balanced_accuracy": 0.5571270514475383
+}
