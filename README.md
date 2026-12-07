@@ -19,6 +19,7 @@ T5-base and SciFive-base localized errors with 96.5% and 97.7% accuracy when giv
 | Qwen | Screened MedQA retrieval | [MEDEC-MS validation with retrieval ablations](qwen/medqa-retrieval/screened/ms_medqa_qwen_detection_drop_leakage.ipynb) |
 | Qwen | Unscreened MedQA retrieval | [MEDEC-MS validation](qwen/medqa-retrieval/unscreened/ms_medqa_qwen_detection_keep_leakage.ipynb), [MEDEC-MS test](qwen/medqa-retrieval/unscreened/ms_medqa_qwen_detection_medec_ms_test.ipynb), [PMC validation](qwen/medqa-retrieval/unscreened/ms_medqa_qwen_detection_keep_leakage_pmc_validation.ipynb) |
 | T5, SciFive | Subtask A (detection), Subtask B (localization), end-to-end pipeline with Qwen MedQA detection | [Localization and pipeline](localization%20and%20pipeline/MEDEC_experiments_and_pipeline.ipynb) |
+| T5 | Earlier single-model attempt at detection and localization (one model outputs -1 or the sentence ID) | [Early experiments](localization%20and%20pipeline/earlier_attempts/Early_experiments_T5.ipynb) |
 
 Start Qwen kernels inside the repository. The notebooks locate the [shared pipeline](DSPy/README.md), which contains the CLI, tests, evaluation inputs, and artifacts. Use the existing Qwen kernel or install the [notebook requirements](DSPy/requirements-notebook.txt) in your Python environment. The unscreened MedQA condition can retrieve source cases overlapping with MEDEC-MS.
 
